@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard | Pawsome Connect</title>
+    <title>Parent Portal | Kids Summer Camp & Activity Program</title>
     <link rel="stylesheet" href="styles/main.css">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <script src="https://cdn.jsdelivr.net/npm/lucide@0.364.0/dist/umd/lucide.min.js"></script>
@@ -16,7 +16,7 @@
         }
 
         body[data-theme="dark"] {
-            --dash-bg: #000000;
+            --dash-bg: #0B0F17;
         }
 
         .dashboard-container {
@@ -351,7 +351,6 @@
         }
 
         /* VIDEO GRID */
-        /* VIDEO PLAY BUTTON PULSE ANIMATION */
         @keyframes pulse-ring {
             0%   { transform: scale(1);    opacity: 0.6; }
             70%  { transform: scale(1.8);  opacity: 0; }
@@ -402,7 +401,7 @@
             background: rgba(0, 0, 0, 0.15);
         }
 
-        /* Play button wrapper — real div so ::before pseudo-elements work */
+        /* Play button wrapper */
         .play-btn {
             position: relative;
             z-index: 10;
@@ -422,7 +421,6 @@
                         box-shadow 0.3s ease;
         }
 
-        /* Pulse ring */
         .play-btn::before {
             content: '';
             position: absolute;
@@ -442,8 +440,8 @@
             transform: scale(1.25);
             background: var(--primary);
             border-color: var(--primary);
-            box-shadow: 0 0 0 10px rgba(217, 119, 6, 0.2),
-                        0 0 32px rgba(217, 119, 6, 0.55);
+            box-shadow: 0 0 0 10px rgba(255, 107, 53, 0.2),
+                        0 0 32px rgba(255, 107, 53, 0.55);
         }
 
         .video-thumb:hover .play-btn [data-lucide],
@@ -451,14 +449,11 @@
             color: white !important;
         }
 
-
-        /* NO SCROLL OVERFLOW */
         * {
             word-wrap: break-word;
             overflow-wrap: break-word;
         }
 
-        /* DARK MODE DATE/TIME FIX */
         [data-theme="dark"] .dash-input::-webkit-calendar-picker-indicator {
             filter: invert(1);
             cursor: pointer;
@@ -473,27 +468,27 @@
             <div class="sidebar-header">
                 <button id="mobile-menu-trigger"><i data-lucide="menu"></i></button>
                 <a href="index.html" class="logo-brand">
-                    <i data-lucide="dog"></i> Pawsome
+                    <i data-lucide="tent"></i> Camp Explorers
                 </a>
                 <button id="close-sidebar" style="background:none; border:none; color:var(--text);"><i
                         data-lucide="x"></i></button>
             </div>
             <div class="nav-items">
                 <div class="nav-item active" data-target="overview"><i data-lucide="layout-dashboard"></i>
-                    <span>Dashboard</span>
+                    <span>Parent Overview</span>
                 </div>
-                <div class="nav-item" data-target="book"><i data-lucide="plus-circle"></i> <span>Book Session</span>
+                <div class="nav-item" data-target="book"><i data-lucide="plus-circle"></i> <span>Enroll Child</span>
                 </div>
-                <div class="nav-item" data-target="sessions"><i data-lucide="calendar"></i> <span>My Sessions</span>
+                <div class="nav-item" data-target="sessions"><i data-lucide="calendar"></i> <span>Camp Schedules</span>
                 </div>
-                <div class="nav-item" data-target="progress"><i data-lucide="award"></i> <span>Dog Progress</span></div>
-                <div class="nav-item" data-target="videos"><i data-lucide="video"></i> <span>Training Videos</span>
+                <div class="nav-item" data-target="progress"><i data-lucide="award"></i> <span>Child Badges</span></div>
+                <div class="nav-item" data-target="videos"><i data-lucide="video"></i> <span>Photos & Videos</span>
                 </div>
-                <div class="nav-item" data-target="homework"><i data-lucide="clipboard-list"></i> <span>Homework</span>
+                <div class="nav-item" data-target="homework"><i data-lucide="clipboard-list"></i> <span>Daily Gear List</span>
                 </div>
-                <div class="nav-item" data-target="notes"><i data-lucide="sticky-note"></i> <span>Trainer Notes</span>
+                <div class="nav-item" data-target="notes"><i data-lucide="sticky-note"></i> <span>Counselor Notes</span>
                 </div>
-                <div class="nav-item" data-target="notifications"><i data-lucide="bell"></i> <span>Notifications</span>
+                <div class="nav-item" data-target="notifications"><i data-lucide="bell"></i> <span>Fee Receipts & Alerts</span>
                 </div>
                 <a href="index.html" class="nav-item logout" style="margin-top: 3rem;"><i data-lucide="log-out"></i>
                     <span>Logout</span></a>
@@ -507,11 +502,12 @@
                     <button id="hamburger" style="padding: 0.5rem; margin-left: -0.5rem; flex-shrink: 0;"><i
                             data-lucide="menu"></i></button>
                     <h2 id="section-title"
-                        style="font-size: clamp(0.85rem, 3.5vw, 1.5rem); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                        Overview</h2>
+                        style="font-size: clamp(0.85rem, 3.5vw, 1.35rem); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Plus Jakarta Sans', sans-serif;">
+                        Parent Overview</h2>
                 </div>
                 <div class="header-right"
-                    style="display: flex; align-items: center; gap: clamp(0.5rem, 2vw, 1.5rem); flex-shrink: 0;">
+                    style="display: flex; align-items: center; gap: clamp(0.5rem, 2vw, 1.25rem); flex-shrink: 0;">
+                    <a href="index.html" class="btn btn-secondary mobile-hide" style="padding: 0.5rem 1rem; font-size: 0.85rem;"><i data-lucide="arrow-left" style="width: 14px;"></i> Public Site</a>
                     <button id="theme-toggle" class="btn-nav-utility" title="Change Theme">
                         <i data-lucide="moon"></i>
                     </button>
@@ -520,11 +516,11 @@
                     </button>
                     <div style="display: flex; align-items: center; gap: 0.5rem;">
                         <div class="avatar"
-                            style="width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem; flex-shrink: 0;">
-                            W</div>
+                            style="width: 36px; height: 36px; border-radius: 50%; background: var(--coral); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">
+                            S</div>
                         <div class="user-info" style="text-align: left;">
-                            <p style="font-weight: 600; font-size: 0.85rem; white-space: nowrap;">Wolfgang M.</p>
-                            <p style="font-size: 0.65rem; opacity: 0.6; white-space: nowrap;">Premium Member</p>
+                            <p style="font-weight: 700; font-size: 0.85rem; white-space: nowrap; color: var(--text);">Sarah Jenkins</p>
+                            <p style="font-size: 0.65rem; opacity: 0.7; white-space: nowrap; color: var(--forest-green); font-weight: 600;">Parent (2 Campers Enrolled)</p>
                         </div>
                     </div>
                 </div>
@@ -533,264 +529,313 @@
             <div class="content-area">
                 <!-- DASHBOARD (OVERVIEW) -->
                 <div id="overview" class="dash-section active">
-                    <h2 style="margin-bottom: 2rem;">Welcome back, Wolfgang! 👋</h2>
-                    <p style="opacity: 0.7; margin-bottom: 2rem;">Here's what's happening with your pack today.</p>
+                    <!-- Welcome Hero Banner -->
+                    <div style="background: linear-gradient(135deg, var(--forest-green) 0%, #0E2922 100%); border-radius: 28px; padding: 2.5rem 2rem; color: white; margin-bottom: 2.5rem; position: relative; overflow: hidden; box-shadow: 0 16px 40px rgba(23,63,53,0.12);">
+                        <div style="position: relative; z-index: 2; max-width: 680px;">
+                            <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem; flex-wrap: wrap;">
+                                <span class="badge-summer float-bob" style="background: var(--coral); color: white; font-size: 0.75rem;">
+                                    <i data-lucide="shield" style="width: 14px; color: white;"></i> PARENT PORTAL • SUMMER 2026
+                                </span>
+                                <span class="camp-note" style="color: var(--soft-sand);">Live Camp Family Hub</span>
+                            </div>
+
+                            <h1 style="color: white; margin-bottom: 1rem; font-size: clamp(1.6rem, 4vw, 2.4rem);">Welcome back, Sarah! 👋</h1>
+
+                            <p style="font-size: 1.05rem; opacity: 0.92; line-height: 1.6; margin-bottom: 1.75rem; color: var(--soft-sand); font-weight: 500;">
+                                Track Leo & Maya’s activity schedules, camp badges, daily lunch menus, counselor notes, and tuition receipts in real time.
+                            </p>
+
+                            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                                <button onclick="document.querySelector('[data-target=\'book\']').click()" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.95rem;">Enroll Another Child</button>
+                                <button onclick="document.querySelector('[data-target=\'sessions\']').click()" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.95rem; background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">View Schedules</button>
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="stat-grid">
                         <div class="dash-card">
-                            <i data-lucide="calendar-check" style="color:var(--primary); margin-bottom: 1rem;"></i>
-                            <h4 style="opacity: 0.6; font-size: 0.8rem; text-transform: uppercase;">Next Session</h4>
-                            <p style="font-size: 1.25rem; font-weight: 600; margin: 0.5rem 0;">April 18, 2026</p>
-                            <span style="color: var(--primary); font-size: 0.8rem;">At 10:00 AM</span>
+                            <i data-lucide="calendar-check" style="color:var(--coral); margin-bottom: 1rem;"></i>
+                            <h4 style="opacity: 0.6; font-size: 0.8rem; text-transform: uppercase;">Next Camp Session</h4>
+                            <p style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0; color: var(--text);">June 15, 2026</p>
+                            <span style="color: var(--forest-green); font-size: 0.8rem; font-weight: 700;">STEM Coding Track • 8:30 AM</span>
                         </div>
                         <div class="dash-card">
-                            <i data-lucide="trending-up" style="color:var(--primary); margin-bottom: 1rem;"></i>
-                            <h4 style="opacity: 0.6; font-size: 0.8rem; text-transform: uppercase;">Command Mastery</h4>
-                            <p style="font-size: 1.25rem; font-weight: 600; margin: 0.5rem 0;">85% Completed</p>
+                            <i data-lucide="trending-up" style="color:var(--coral); margin-bottom: 1rem;"></i>
+                            <h4 style="opacity: 0.6; font-size: 0.8rem; text-transform: uppercase;">Activity Badges Completed</h4>
+                            <p style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0; color: var(--text);">8 Badges Earned</p>
                             <div
                                 style="width:100%; height:6px; background:var(--border); border-radius:3px; margin-top:0.5rem;">
-                                <div style="width:85%; height:100%; background:var(--primary); border-radius:3px;">
+                                <div style="width:80%; height:100%; background:var(--coral); border-radius:3px;">
                                 </div>
                             </div>
                         </div>
                         <div class="dash-card">
-                            <i data-lucide="check-square" style="color:var(--primary); margin-bottom: 1rem;"></i>
-                            <h4 style="opacity: 0.6; font-size: 0.8rem; text-transform: uppercase;">Homework Tasks</h4>
-                            <p style="font-size: 1.25rem; font-weight: 600; margin: 0.5rem 0;">3 Pending</p>
-                            <span style="color: var(--error); font-size: 0.8rem;">Requires attention</span>
+                            <i data-lucide="dollar-sign" style="color:var(--coral); margin-bottom: 1rem;"></i>
+                            <h4 style="opacity: 0.6; font-size: 0.8rem; text-transform: uppercase;">Tuition Fee Status</h4>
+                            <p style="font-size: 1.25rem; font-weight: 700; margin: 0.5rem 0; color: var(--text);">Paid in Full</p>
+                            <span style="color: var(--forest-green); font-size: 0.8rem; font-weight: 700;">Receipt #CE-2026-8890</span>
                         </div>
                     </div>
 
                     <div class="dash-card" style="margin-top: 2rem;">
-                        <h3 style="margin-bottom: 1.5rem;">Recent Activity</h3>
+                        <h3 style="margin-bottom: 1.5rem;">Recent Camp Activity</h3>
                         <div style="display: flex; flex-direction: column; gap: 1rem;">
                             <div class="activity-row"
                                 style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: var(--bg); border-radius: 12px; gap: 1rem;">
-                                <span style="font-size: clamp(0.8rem, 3vw, 1rem);">In-home training session
-                                    completed</span>
+                                <span style="font-size: clamp(0.8rem, 3vw, 1rem);">Leo enrolled in STEM Coding Week 2 (Confirmed)</span>
                                 <span class="activity-time"
-                                    style="opacity: 0.5; font-size: 0.75rem; white-space: nowrap; flex-shrink: 0;">2
-                                    days ago</span>
+                                    style="opacity: 0.5; font-size: 0.75rem; white-space: nowrap; flex-shrink: 0;">1 day ago</span>
                             </div>
                             <div class="activity-row"
                                 style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: var(--bg); border-radius: 12px; gap: 1rem;">
-                                <span style="font-size: clamp(0.8rem, 3vw, 1rem);">New training video unlocked:
-                                    "Advanced Recall"</span>
+                                <span style="font-size: clamp(0.8rem, 3vw, 1rem);">Maya completed Clay Pottery Project in Fine Arts Track</span>
                                 <span class="activity-time"
-                                    style="opacity: 0.5; font-size: 0.75rem; white-space: nowrap; flex-shrink: 0;">4
-                                    days ago</span>
+                                    style="opacity: 0.5; font-size: 0.75rem; white-space: nowrap; flex-shrink: 0;">3 days ago</span>
+                            </div>
+                            <div class="activity-row"
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: var(--bg); border-radius: 12px; gap: 1rem;">
+                                <span style="font-size: clamp(0.8rem, 3vw, 1rem);">Fee Payment of $699 processed for June Session</span>
+                                <span class="activity-time"
+                                    style="opacity: 0.5; font-size: 0.75rem; white-space: nowrap; flex-shrink: 0;">5 days ago</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- BOOK SESSION -->
+                <!-- ENROLL CHILD IN ACTIVITY CAMP -->
                 <div id="book" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">Book a New Session</h2>
+                    <h2 style="margin-bottom: 2rem;">Enroll Child in Activity Camp</h2>
                     <form class="dash-form">
                         <div>
-                            <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Service Type</label>
+                            <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Select Child</label>
                             <select class="dash-input">
-                                <option>Initial In-Home Audit</option>
-                                <option>In-Home Behavioral Session</option>
-                                <option>Puppy Foundations Package</option>
-                                <option>Group Socialization (Outdoor)</option>
+                                <option>Leo Jenkins (Age 9)</option>
+                                <option>Maya Jenkins (Age 7)</option>
+                                <option>+ Register New Child</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Activity Camp Track</label>
+                            <select class="dash-input">
+                                <option>STEM Coding & Robotics (Ages 7-16)</option>
+                                <option>Youth Sports & Athletics (Ages 5-16)</option>
+                                <option>Fine Arts & Craft Studio (Ages 5-14)</option>
+                                <option>Nature & Outdoor Wilderness Quest (Ages 6-16)</option>
+                                <option>Performing Arts & Theater (Ages 6-15)</option>
                             </select>
                         </div>
                         <div class="grid-resp-2" style="gap: 1rem;">
                             <div>
-                                <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Preferred
-                                    Date</label>
-                                <input type="date" class="dash-input">
+                                <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Camp Start Date</label>
+                                <input type="date" class="dash-input" value="2026-06-15">
                             </div>
                             <div>
-                                <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Preferred
-                                    Time</label>
-                                <input type="time" class="dash-input">
+                                <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Camp End Date</label>
+                                <input type="date" class="dash-input" value="2026-06-26">
                             </div>
                         </div>
                         <div>
-                            <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Notes for
-                                Trainer</label>
-                            <textarea class="dash-input" style="height: 120px;"
-                                placeholder="What behavior would you like to focus on?"></textarea>
+                            <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Tuition Plan & Fee Payment</label>
+                            <select class="dash-input">
+                                <option>Full-Day Adventurer ($699/month)</option>
+                                <option>Weekly Explorer ($199/week)</option>
+                                <option>Elite All-Access Pass ($1,199/season)</option>
+                            </select>
                         </div>
-                        <button type="submit" class="btn btn-primary" style="padding: 1.25rem;">Confirm Booking
-                            Request</button>
+                        <div>
+                            <label style="display:block; margin-bottom:0.5rem; font-weight:600;">Special Instructions / Medical Notes</label>
+                            <textarea class="dash-input" style="height: 120px;"
+                                placeholder="List any dietary restrictions, allergies, or counselor notes..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="padding: 1.25rem;">Confirm Enrollment & Pay Fee</button>
                     </form>
                 </div>
 
-                <!-- MY SESSIONS -->
+                <!-- MY SESSIONS / CAMP SCHEDULES -->
                 <div id="sessions" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">My Scheduled Sessions</h2>
+                    <h2 style="margin-bottom: 2rem;">Active Camp Schedules & Status</h2>
                     <div style="display: flex; flex-direction: column; gap: 1rem;">
                         <div class="dash-card session-card"
                             style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
                             <div>
-                                <h4 style="margin-bottom: 0.25rem;">Advanced Recall Mastery</h4>
+                                <h4 style="margin-bottom: 0.25rem;">Leo Jenkins - STEM Coding & Robotics</h4>
                                 <p class="location-row"
                                     style="font-size: 0.9rem; opacity: 0.7; display: flex; align-items: center; gap: 0.5rem;">
-                                    <i data-lucide="map-pin" style="width:14px;"></i> At Home - 123 Dog Lane
+                                    <i data-lucide="map-pin" style="width:14px;"></i> Campus Tech Lab B • 123 Camp Adventure Way
                                 </p>
                             </div>
                             <div style="text-align: right;">
-                                <p style="font-weight: 600; color: var(--primary);">April 18, 10:00 AM</p>
+                                <p style="font-weight: 600; color: var(--primary);">June 15 - June 26 (8:30 AM - 4:30 PM)</p>
                                 <span
-                                    style="background: var(--success-light); color: var(--success-dark); padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; display: inline-block; margin-top: 0.25rem;">CONFIRMED</span>
+                                    style="background: var(--success-light); color: var(--success-dark); padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; display: inline-block; margin-top: 0.25rem;">ENROLLED / FEE PAID</span>
                             </div>
                         </div>
                         <div class="dash-card session-card"
                             style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
                             <div>
-                                <h4 style="margin-bottom: 0.25rem;">Leash Reactivity Audit</h4>
+                                <h4 style="margin-bottom: 0.25rem;">Maya Jenkins - Fine Arts & Craft Studio</h4>
                                 <p class="location-row"
                                     style="font-size: 0.9rem; opacity: 0.7; display: flex; align-items: center; gap: 0.5rem;">
-                                    <i data-lucide="map-pin" style="width:14px;"></i> Central Park South
+                                    <i data-lucide="map-pin" style="width:14px;"></i> Studio Room 3 • 123 Camp Adventure Way
                                 </p>
                             </div>
                             <div style="text-align: right;">
-                                <p style="font-weight: 600; opacity: 0.5;">May 02, 11:30 AM</p>
+                                <p style="font-weight: 600; color: var(--primary);">July 06 - July 17 (9:00 AM - 12:00 PM)</p>
                                 <span
-                                    style="background: var(--slate-light); color: var(--slate); padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; display: inline-block; margin-top: 0.25rem;">PENDING</span>
+                                    style="background: var(--success-light); color: var(--success-dark); padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; display: inline-block; margin-top: 0.25rem;">ENROLLED / FEE PAID</span>
+                            </div>
+                        </div>
+                        <div class="dash-card session-card"
+                            style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Leo Jenkins - Outdoor Nature Quest</h4>
+                                <p class="location-row"
+                                    style="font-size: 0.9rem; opacity: 0.7; display: flex; align-items: center; gap: 0.5rem;">
+                                    <i data-lucide="map-pin" style="width:14px;"></i> Forest Trail Pavilion
+                                </p>
+                            </div>
+                            <div style="text-align: right;">
+                                <p style="font-weight: 600; opacity: 0.5;">August 03 - August 14 (8:30 AM - 4:30 PM)</p>
+                                <span
+                                    style="background: var(--warning-light); color: var(--warning-dark); padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; display: inline-block; margin-top: 0.25rem;">PENDING APPROVAL</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- DOG PROGRESS -->
+                <!-- CHILD PROGRESS & BADGES -->
                 <div id="progress" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">Wolf's Progress Tracker</h2>
+                    <h2 style="margin-bottom: 2rem;">Camper Progress & Badges Tracker</h2>
                     <div class="progress-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem;">
                         <div class="dash-card">
-                            <h3 style="margin-bottom: 1.5rem;">Behavioral Score</h3>
+                            <h3 style="margin-bottom: 1.5rem;">Leo's STEM Coding Badge Progress</h3>
                             <div style="display: flex; align-items: center; justify-content: center; height: 150px;">
                                 <div
                                     style="width: 120px; height: 120px; border-radius: 50%; border: 10px solid var(--primary); display: flex; align-items: center; justify-content: center;">
-                                    <h1 style="font-size: 2.5rem;">8.5</h1>
+                                    <h1 style="font-size: 2.5rem;">9.2</h1>
                                 </div>
                             </div>
-                            <p style="text-align: center; margin-top: 1rem; opacity: 0.7;">"Significant improvement in
-                                impulse control and reactivity levels."</p>
+                            <p style="text-align: center; margin-top: 1rem; opacity: 0.7;">"Demonstrates exceptional logic in Python game loops and Lego robotics building."</p>
                         </div>
                         <div class="dash-card">
-                            <h3 style="margin-bottom: 1.5rem;">Skill Checklist</h3>
+                            <h3 style="margin-bottom: 1.5rem;">Camper Skill Checklist</h3>
                             <ul style="display: flex; flex-direction: column; gap: 1rem;">
                                 <li style="display: flex; justify-content: space-between; align-items: center;">
-                                    <span>Heel Position</span> <i data-lucide="check-circle"
+                                    <span>Python Game Loop Logic</span> <i data-lucide="check-circle"
                                         style="color: var(--success);"></i>
                                 </li>
                                 <li style="display: flex; justify-content: space-between; align-items: center;">
-                                    <span>Place Command</span> <i data-lucide="check-circle"
+                                    <span>Lego Robotics Sensor Assembly</span> <i data-lucide="check-circle"
                                         style="color: var(--success);"></i>
                                 </li>
                                 <li style="display: flex; justify-content: space-between; align-items: center;">
-                                    <span>Duration Stay</span> <i data-lucide="clock"
+                                    <span>Soccer Dribbling & Passing</span> <i data-lucide="check-circle"
+                                        style="color: var(--success);"></i>
+                                </li>
+                                <li style="display: flex; justify-content: space-between; align-items: center;">
+                                    <span>Wilderness Compass Navigation</span> <i data-lucide="clock"
                                         style="color: var(--primary);"></i>
-                                </li>
-                                <li style="display: flex; justify-content: space-between; align-items: center;">
-                                    <span>Park Recall</span> <i data-lucide="circle" style="opacity: 0.2;"></i>
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
 
-                <!-- TRAINING VIDEOS -->
+                <!-- TRAINING / ACTIVITY VIDEOS & PHOTOS -->
                 <div id="videos" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">Training Video Library</h2>
+                    <h2 style="margin-bottom: 2rem;">Camper Daily Photos & Activity Videos</h2>
                     <div class="video-grid">
                         <div class="dash-card" style="padding: 0; overflow: hidden;">
                             <div class="video-thumb"
-                                style="background-image: url('assets/training/thumb-obedience.png');">
+                                style="background-image: url('https://images.pexels.com/photos/8613268/pexels-photo-8613268.jpeg?auto=compress&cs=tinysrgb&w=600');">
                                 <div class="play-btn"><i data-lucide="play" style="width: 28px; height: 28px;"></i></div>
                             </div>
                             <div style="padding: 1.5rem;">
-                                <h4>Mastering the 'Sit'</h4>
-                                <p style="opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem;">Basics • 12 mins</p>
+                                <h4>Robotics Workshop Day 3</h4>
+                                <p style="opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem;">STEM Track • 15 mins</p>
                             </div>
                         </div>
                         <div class="dash-card" style="padding: 0; overflow: hidden;">
-                            <div class="video-thumb" style="background-image: url('assets/training/thumb-recall.png');">
+                            <div class="video-thumb" style="background-image: url('https://images.pexels.com/photos/8613318/pexels-photo-8613318.jpeg?auto=compress&cs=tinysrgb&w=600');">
                                 <div class="play-btn"><i data-lucide="play" style="width: 28px; height: 28px;"></i></div>
                             </div>
                             <div style="padding: 1.5rem;">
-                                <h4>Advanced Recall Training</h4>
-                                <p style="opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem;">Behavioral • 18 mins
+                                <h4>Soccer Tournament Highlights</h4>
+                                <p style="opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem;">Sports Track • 22 mins
                                 </p>
                             </div>
                         </div>
                         <div class="dash-card" style="padding: 0; overflow: hidden;">
-                            <div class="video-thumb" style="background-image: url('assets/training/thumb-leash.png');">
-                                <div class="play-btn"><i data-lucide="lock" style="width: 28px; height: 28px; opacity: 0.8;"></i></div>
+                            <div class="video-thumb" style="background-image: url('https://images.pexels.com/photos/8613070/pexels-photo-8613070.jpeg?auto=compress&cs=tinysrgb&w=600');">
+                                <div class="play-btn"><i data-lucide="play" style="width: 28px; height: 28px; opacity: 0.8;"></i></div>
                             </div>
-                            <div style="padding: 1.5rem; opacity: 0.5;">
-                                <h4>Urban Leash Management</h4>
-                                <p style="opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem;">Unlocked at Level 5</p>
+                            <div style="padding: 1.5rem;">
+                                <h4>Friday Fine Arts Exhibition</h4>
+                                <p style="opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem;">Arts Track • 18 mins</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- HOMEWORK -->
+                <!-- DAILY GEAR CHECKLIST -->
                 <div id="homework" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">Homework Tasks</h2>
+                    <h2 style="margin-bottom: 2rem;">Daily Pack List & Gear Checklist</h2>
                     <div style="display: flex; flex-direction: column; gap: 1rem;">
                         <div class="dash-card" style="display:flex; align-items: flex-start; gap: 1rem; padding: 1.5rem;">
-                            <input type="checkbox" style="width: 18px; height: 18px; accent-color: var(--primary); cursor: pointer; flex-shrink: 0; margin-top: 0.25rem;">
+                            <input type="checkbox" checked style="width: 18px; height: 18px; accent-color: var(--primary); cursor: pointer; flex-shrink: 0; margin-top: 0.25rem;">
                             <div>
-                                <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Impulse Control Stays</h5>
-                                <p style="font-size: 0.85rem; opacity: 0.7;">Practice 3 minutes of stay while toys are
-                                    moved around him.</p>
+                                <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Refillable Water Bottle</h5>
+                                <p style="font-size: 0.85rem; opacity: 0.7;">Required for all sports, nature hikes, and outdoor activities.</p>
+                            </div>
+                        </div>
+                        <div class="dash-card" style="display:flex; align-items: flex-start; gap: 1rem; padding: 1.5rem;">
+                            <input type="checkbox" checked style="width: 18px; height: 18px; accent-color: var(--primary); cursor: pointer; flex-shrink: 0; margin-top: 0.25rem;">
+                            <div>
+                                <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Sunscreen & Camper Cap</h5>
+                                <p style="font-size: 0.85rem; opacity: 0.7;">FPS 50+ sunscreen for afternoon outdoor games and pool sessions.</p>
                             </div>
                         </div>
                         <div class="dash-card" style="display:flex; align-items: flex-start; gap: 1rem; padding: 1.5rem;">
                             <input type="checkbox" style="width: 18px; height: 18px; accent-color: var(--primary); cursor: pointer; flex-shrink: 0; margin-top: 0.25rem;">
                             <div>
-                                <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Urban Sound Desensitization</h5>
-                                <p style="font-size: 0.85rem; opacity: 0.7;">10 minutes sitting near the park entrance
-                                    during bike traffic.</p>
+                                <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Swimsuit & Towel</h5>
+                                <p style="font-size: 0.85rem; opacity: 0.7;">Pack in water-resistant bag for Wednesday pool activity.</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- TRAINER NOTES -->
+                <!-- COUNSELOR NOTES -->
                 <div id="notes" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">Lead Trainer Notes</h2>
+                    <h2 style="margin-bottom: 2rem;">Camp Director & Counselor Notes</h2>
                     <div class="dash-card"
                         style="background: rgba(var(--primary-rgb), 0.05); border-left: 8px solid var(--primary);">
-                        <p style="font-style: italic; font-size: 1.1rem; line-height: 1.8; opacity: 0.8;">"Wolf is
-                            making exceptional progress with the 'Place' command. He is beginning to settle much faster.
-                            Please ensure you are rewarding the calm settle, not just the action of getting on the bed.
-                            Keep up the high-value salmon treats for the recall practice—it's clearly his favorite
-                            motivator!"</p>
-                        <p style="margin-top: 2rem; font-weight: 600;">- Alex Paws, Head Specialist</p>
-                        <p style="font-size: 0.8rem; opacity: 0.5;">Sent April 12, 2026</p>
+                        <p style="font-style: italic; font-size: 1.1rem; line-height: 1.8; opacity: 0.8;">"Leo has shown fantastic teamwork in our Python game coding lab! He helped his peer debug a loop statement today. Maya completed her acrylic painting of a nature forest—it will be featured in Friday's art gallery showcase!"</p>
+                        <p style="margin-top: 2rem; font-weight: 600;">- Elena Vance, Camp Director & Counselor Alex</p>
+                        <p style="font-size: 0.8rem; opacity: 0.5;">Sent June 18, 2026</p>
                     </div>
                 </div>
 
-                <!-- NOTIFICATIONS -->
+                <!-- NOTIFICATIONS & FEE RECEIPTS -->
                 <div id="notifications" class="dash-section">
-                    <h2 style="margin-bottom: 2rem;">Your Notifications</h2>
+                    <h2 style="margin-bottom: 2rem;">Notifications & Fee Payment Receipts</h2>
                     <div style="display: flex; flex-direction: column; gap: 1rem;">
                         <div
-                            style="background: var(--card-bg); padding: 1.5rem; border-radius: 16px; border-left: 4px solid var(--info); display: flex; gap: 1rem; align-items: flex-start;">
-                            <i data-lucide="info" style="color: var(--info); margin-top: 0.25rem;"></i>
+                            style="background: var(--card-bg); padding: 1.5rem; border-radius: 16px; border-left: 4px solid var(--success); display: flex; gap: 1rem; align-items: flex-start;">
+                            <i data-lucide="dollar-sign" style="color: var(--success); margin-top: 0.25rem;"></i>
                             <div>
-                                <p style="font-weight: 600;">New Training Guide Available</p>
-                                <p style="opacity: 0.7; font-size: 0.9rem;">"How to handle rainy day exercise" has been
-                                    added to the library.</p>
+                                <p style="font-weight: 600;">Fee Payment Receipt Downloadable</p>
+                                <p style="opacity: 0.7; font-size: 0.9rem;">Tuition fee receipt for Summer Adventurer ($699) processed successfully.</p>
                                 <span style="font-size: 0.7rem; opacity: 0.5;">2 hours ago</span>
                             </div>
                         </div>
                         <div
-                            style="background: var(--card-bg); padding: 1.5rem; border-radius: 16px; border-left: 4px solid var(--success); display: flex; gap: 1rem; align-items: flex-start;">
-                            <i data-lucide="check-circle" style="color: var(--success); margin-top: 0.25rem;"></i>
+                            style="background: var(--card-bg); padding: 1.5rem; border-radius: 16px; border-left: 4px solid var(--info); display: flex; gap: 1rem; align-items: flex-start;">
+                            <i data-lucide="check-circle" style="color: var(--info); margin-top: 0.25rem;"></i>
                             <div>
-                                <p style="font-weight: 600;">Session Confirmed</p>
-                                <p style="opacity: 0.7; font-size: 0.9rem;">Your session on April 18 at 10 AM is now
-                                    confirmed.</p>
-                                <span style="font-size: 0.7rem; opacity: 0.5;">Yesterday</span>
+                                <p style="font-weight: 600;">Camp Schedule Confirmed</p>
+                                <p style="opacity: 0.7; font-size: 0.9rem;">Leo's STEM Coding session for June 15 is officially confirmed by admissions.</p>
+                                <span style="font-size: 0.7rem; opacity: 0.5;">1 day ago</span>
                             </div>
                         </div>
                     </div>

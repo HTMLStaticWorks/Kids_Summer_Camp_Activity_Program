@@ -4,27 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | Elite Training Spectrum</title>
+    <title>Camp Services & Packages | Kids Summer Camp</title>
     <link rel="stylesheet" href="styles/main.css">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <script src="https://cdn.jsdelivr.net/npm/lucide@0.364.0/dist/umd/lucide.min.js"></script>
+    <style>
+        .service-spectrum {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        @media (max-width: 900px) {
+            .service-spectrum {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
     <header>
         <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
             <a href="index.html" class="logo-brand">
-                <i data-lucide="dog"></i> Pawsome
+                <i data-lucide="tent"></i> Camp Explorers
             </a>
             <nav class="nav-links">
-                <div class="dropdown"><a href="javascript:void(0)" class="dropdown-trigger">Home <i
-                            data-lucide="chevron-down"></i></a>
-                    <div class="dropdown-menu"><a href="index.html">Home 1 (Classic)</a><a href="home-premium.html">Home
-                            2 (Premium)</a></div>
-                </div>
+                <a href="index.html">Home 1</a>
+                <a href="home-premium.html">Home 2</a>
                 <a href="about.html">About</a>
                 <a href="programs.html">Programs</a>
-                <a href="services.html">Services</a>
+                <a href="services.html" class="active">Services</a>
                 <a href="pricing.html">Pricing</a>
                 <a href="contact.html">Contact</a>
                 <a href="dashboard.html" style="font-weight: 700;">Dashboard</a>
@@ -57,129 +67,202 @@
     </header>
 
     <main>
-        <!-- Section 1: Hero (Services) -->
-        <section class="hero-section reveal-zoom"
-            style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.pexels.com/photos/1633522/pexels-photo-1633522.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 12rem 0; color: white; text-align: center; width: 100%;">
-            <div class="container">
-                <h1 style="color: white; font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 2rem;">Elite Training
-                    Programs</h1>
-                <p style="font-size: 1.25rem; opacity: 0.9; max-width: 800px; margin: 0 auto;">Tailored behavioral
-                    science for every life stage. We bring the results directly to your living room.</p>
+        <!-- Section 1: Services Showcase Hero (Unique Premium Layout) -->
+        <section style="padding: 9rem 0 6rem; background: var(--bg); position: relative; overflow: hidden;">
+            <div class="blob-bg-1" style="top: -5%; right: -5%; background: radial-gradient(circle, rgba(233,120,91,0.18) 0%, transparent 70%);"></div>
+            <div class="blob-bg-2" style="bottom: 0%; left: -5%; background: radial-gradient(circle, rgba(23,63,53,0.15) 0%, transparent 70%);"></div>
+
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="grid-resp-2" style="align-items: center; gap: 4rem;">
+                    <!-- Left Hero Content & Quick Service Feature Strip -->
+                    <div class="reveal-left">
+                        <div style="margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;">
+                            <span class="badge-summer float-bob">
+                                <i data-lucide="shield-check" style="width: 16px; color: white;"></i> FULL-SERVICE CAMP CARE
+                            </span>
+                            <span class="badge-forest">All-Inclusive Services</span>
+                        </div>
+
+                        <h1 style="margin-bottom: 1.25rem; color: var(--text); line-height: 1.15;">
+                            Everything They Need For an Unforgettable Summer.
+                        </h1>
+
+                        <p style="font-size: 1.15rem; line-height: 1.7; opacity: 0.88; margin-bottom: 2.25rem; font-weight: 500;">
+                            From chef-prepared organic dining and GPS-tracked shuttles to 24/7 registered pediatric nurses—we handle every detail so your child experiences pure summer joy with total peace of mind for parents.
+                        </p>
+
+                        <!-- Quick Service Highlights Grid Strip -->
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 2.5rem;">
+                            <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 0.85rem; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                                <div style="background: rgba(233,120,91,0.15); width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--coral); flex-shrink: 0;">
+                                    <i data-lucide="utensils" style="width: 22px; height: 22px;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="margin: 0; font-size: 0.95rem; color: var(--text);">Organic Dining</h5>
+                                    <p style="margin: 0; font-size: 0.78rem; opacity: 0.75;">Nut-free chef lunches</p>
+                                </div>
+                            </div>
+
+                            <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 0.85rem; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                                <div style="background: rgba(23,63,53,0.12); width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--forest-green); flex-shrink: 0;">
+                                    <i data-lucide="bus" style="width: 22px; height: 22px;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="margin: 0; font-size: 0.95rem; color: var(--text);">Safe Transit</h5>
+                                    <p style="margin: 0; font-size: 0.78rem; opacity: 0.75;">GPS tracked shuttles</p>
+                                </div>
+                            </div>
+
+                            <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 0.85rem; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                                <div style="background: rgba(23,63,53,0.12); width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--forest-green); flex-shrink: 0;">
+                                    <i data-lucide="heart-pulse" style="width: 22px; height: 22px;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="margin: 0; font-size: 0.95rem; color: var(--text);">Medical Care</h5>
+                                    <p style="margin: 0; font-size: 0.78rem; opacity: 0.75;">24/7 Registered nurse</p>
+                                </div>
+                            </div>
+
+                            <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 18px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 0.85rem; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                                <div style="background: rgba(233,120,91,0.15); width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--coral); flex-shrink: 0;">
+                                    <i data-lucide="smartphone" style="width: 22px; height: 22px;"></i>
+                                </div>
+                                <div>
+                                    <h5 style="margin: 0; font-size: 0.95rem; color: var(--text);">Live Updates</h5>
+                                    <p style="margin: 0; font-size: 0.78rem; opacity: 0.75;">Daily parent portal feed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center;">
+                            <a href="#services-list" class="btn btn-primary hero-btn">Explore All Services</a>
+                            <a href="pricing.html" class="btn btn-secondary hero-btn">View All Pricing</a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Visual Showcase Composition -->
+                    <div class="reveal-right" style="position: relative;">
+                        <!-- Main Featured Service Card with Photo -->
+                        <div style="background: var(--card-bg); border-radius: 32px; border: 1px solid var(--border); padding: 1.5rem; box-shadow: 0 25px 50px rgba(23,63,53,0.12); position: relative; overflow: hidden;">
+                            <img src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Camp Services in Action" style="width: 100%; height: 380px; object-fit: cover; border-radius: 24px;">
+
+                            <!-- Floating Glassmorphism Badge 1 (Top Left) -->
+                            <div style="position: absolute; top: 2.25rem; left: 2.25rem; background: rgba(23, 63, 53, 0.85); backdrop-filter: blur(12px); color: white; padding: 0.75rem 1.25rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; gap: 0.75rem;" class="float-bob">
+                                <div style="background: var(--coral); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                                    <i data-lucide="shield-check" style="width: 18px; height: 18px;"></i>
+                                </div>
+                                <div>
+                                    <div style="font-size: 0.85rem; font-weight: 800; line-height: 1.1;">100% Certified</div>
+                                    <div style="font-size: 0.7rem; opacity: 0.85;">CPR & Safety First</div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glassmorphism Badge 2 (Bottom Right) -->
+                            <div style="position: absolute; bottom: 2.25rem; right: 2.25rem; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); color: var(--forest-green); padding: 0.85rem 1.35rem; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.18); border: 2px solid var(--soft-sand); display: flex; align-items: center; gap: 0.75rem;" class="reveal-zoom">
+                                <div style="background: rgba(23,63,53,0.1); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--forest-green);">
+                                    <i data-lucide="bus" style="width: 20px; height: 20px;"></i>
+                                </div>
+                                <div>
+                                    <div style="font-size: 0.88rem; font-weight: 800; line-height: 1.1; color: var(--forest-green);">Live GPS Transit</div>
+                                    <div style="font-size: 0.72rem; color: var(--coral); font-weight: 700;">Active Route Sync</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Section 2: Spectrum Grid -->
-        <section>
+        <!-- Section: Service Spectrum -->
+        <section style="background: var(--bg);">
             <div class="container">
-                <div class="reveal" style="text-align: center; margin-bottom: 6rem;">
-                    <span
-                        style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">The
-                        Pawsome Spectrum</span>
-                    <h2 style="margin-top: 1rem;">Solutions for Every Paw</h2>
+                <div class="reveal-up" style="text-align: center; margin-bottom: 5rem;">
+                    <h2>Our Camp Offerings</h2>
+                    <p style="opacity: 0.7;">Comprehensive care tailored to your family's summer schedule.</p>
                 </div>
-                <div class="grid-3 stagger-container">
-                    <div class="card reveal-left">
-                        <div class="card-img-wrapper"><img
-                                src="https://images.pexels.com/photos/34762918/pexels-photo-34762918.jpeg"
-                                alt="Puppy Foundations"></div>
-                        <h3>Puppy Foundations</h3>
-                        <p>Critical socialization and foundation behaviors for dogs under 6 months old.</p>
+
+                <div class="service-spectrum stagger-container">
+                    <div class="card reveal-left" style="display: flex; flex-direction: column; text-align: center; padding: 3rem 2rem;">
+                        <div
+                            style="background: var(--card-bg); border: 1px solid var(--border); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
+                            <i data-lucide="sun" style="width: 40px; height: 40px;"></i>
+                        </div>
+                        <h3>Full-Day Summer Camp</h3>
+                        <p style="opacity: 0.7; margin-bottom: 2rem;">Complete summer care from 8:30 AM to 4:30 PM with hot lunch, two activity tracks per day, swim time, and outdoor games.</p>
+                        <a href="pricing.html" class="btn btn-secondary" style="margin-top: auto;">Explore Full-Day</a>
                     </div>
-                    <div class="card blur-in">
-                        <div class="card-img-wrapper"><img
-                                src="https://images.pexels.com/photos/1174081/pexels-photo-1174081.jpeg"
-                                alt="Calm & Control"></div>
-                        <h3>Calm & Control</h3>
-                        <p>Mastering leash reactivity and impulse control in high-distraction environments.</p>
+
+                    <div class="card blur-in" style="display: flex; flex-direction: column; text-align: center; padding: 3rem 2rem; border-color: var(--primary);">
+                        <div
+                            style="background: var(--card-bg); border: 1px solid var(--border); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
+                            <i data-lucide="clock" style="width: 40px; height: 40px;"></i>
+                        </div>
+                        <h3>Half-Day Specialty Workshops</h3>
+                        <p style="opacity: 0.7; margin-bottom: 2rem;">Focused 3-hour morning or afternoon sessions dedicated to intensive STEM coding, fine arts studio, or sports league play.</p>
+                        <a href="pricing.html" class="btn btn-primary" style="margin-top: auto;">Explore Half-Day</a>
                     </div>
-                    <div class="card reveal-right">
-                        <div class="card-img-wrapper"><img
-                                src="https://images.pexels.com/photos/20728624/pexels-photo-20728624.jpeg"
-                                alt="Off-Leash Freedom"></div>
-                        <h3>Off-Leash Freedom</h3>
-                        <p>Bulletproof recall and reliable distance commands for a life of exploration.</p>
+
+                    <div class="card reveal-right" style="display: flex; flex-direction: column; text-align: center; padding: 3rem 2rem;">
+                        <div
+                            style="background: var(--card-bg); border: 1px solid var(--border); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
+                            <i data-lucide="shield-check" style="width: 40px; height: 40px;"></i>
+                        </div>
+                        <h3>Extended Care & Weekends</h3>
+                        <p style="opacity: 0.7; margin-bottom: 2rem;">Early drop-off starting at 7:30 AM and late pick-up until 6:00 PM, plus specialized Saturday outdoor adventure day-camps.</p>
+                        <a href="pricing.html" class="btn btn-secondary" style="margin-top: auto;">Explore Extended Care</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section 3: Value Add -->
+        <!-- Section: Comparison Table -->
         <section style="background: var(--card-bg);">
             <div class="container">
-                <div class="grid-resp-2">
-                    <div class="reveal-left" style="display: flex; justify-content: center; align-items: center;">
-                        <img src="https://images.pexels.com/photos/7788660/pexels-photo-7788660.jpeg"
-                            alt="Result Guarantee"
-                            class="service-result-img">
-                    </div>
-                    <div class="reveal-right">
-                        <span
-                            style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">The
-                            Pawsome Promise</span>
-                        <h2 style="margin: 1.5rem 0 2rem;">Lasting Result Guarantee</h2>
-                        <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2.5rem; line-height: 1.8;">Our
-                            programs are designed for long-term sustainability. We don't just train during the session;
-                            we provide the digital tools, video libraries, and ongoing support you need to maintain the
-                            behavior for years to come.</p>
-                        <a href="pricing.html" class="btn btn-secondary">Explore Membership Perks</a>
-                    </div>
+                <div class="reveal-zoom" style="text-align: center; margin-bottom: 4rem;">
+                    <h2>Compare Package Features</h2>
+                    <p style="opacity: 0.7;">Select the right tier of experience for your camper.</p>
                 </div>
-            </div>
-        </section>
 
-        <!-- Section 4: Comparison Table -->
-        <section>
-            <div class="container">
-                <div class="reveal" style="text-align: center; margin-bottom: 6rem;">
-                    <span
-                        style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Comparison</span>
-                    <h2 style="margin-top: 1rem; margin-bottom: 1.5rem;">Choose Your Pathway</h2>
-                    <p style="font-weight: 500; font-size: 1.1rem; opacity: 0.8; max-width: 600px; margin: 0 auto;">A transparent look at our premium pathways and what you can expect from each engagement.</p>
-                </div>
-                <div class="table-responsive" style="overflow-x: auto; padding: 1rem;">
-                    <table
-                        style="width: 100%; border-collapse: collapse; min-width: 700px; background: var(--card-bg); border-radius: 24px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
-                        <thead style="background: var(--secondary); color: white;">
-                            <tr>
-                                <th style="padding: 2rem; text-align: left;">Features</th>
-                                <th style="padding: 2rem; text-align: center;">Basic</th>
-                                <th style="padding: 2rem; text-align: center;">Elite</th>
-                                <th style="padding: 2rem; text-align: center;">Master</th>
+                <div class="reveal-up" style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; background: var(--bg); border-radius: 16px; overflow: hidden; border: 1px solid var(--border);">
+                        <thead>
+                            <tr style="background: var(--secondary); color: white; text-align: left;">
+                                <th style="padding: 1.5rem;">Feature</th>
+                                <th style="padding: 1.5rem;">Explorer (Half-Day)</th>
+                                <th style="padding: 1.5rem;">Adventurer (Full-Day)</th>
+                                <th style="padding: 1.5rem;">Elite All-Access Pass</th>
                             </tr>
                         </thead>
-                        <tbody style="opacity: 0.9;">
+                        <tbody>
                             <tr style="border-bottom: 1px solid var(--border);">
-                                <td style="padding: 1.5rem 2rem; font-weight: 600;">In-Home Sessions</td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;">4</td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;">8</td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;">12</td>
+                                <td style="padding: 1.25rem; font-weight: 600;">Activity Tracks Included</td>
+                                <td style="padding: 1.25rem;">1 Track / Session</td>
+                                <td style="padding: 1.25rem;">2 Tracks / Session</td>
+                                <td style="padding: 1.25rem; color: var(--primary); font-weight: 700;">Unlimited Tracks</td>
                             </tr>
                             <tr style="border-bottom: 1px solid var(--border);">
-                                <td style="padding: 1.5rem 2rem; font-weight: 600;">Digital Portal</td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="check"
-                                        style="color: var(--success);"></i></td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="check"
-                                        style="color: var(--success);"></i></td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="check"
-                                        style="color: var(--success);"></i></td>
+                                <td style="padding: 1.25rem; font-weight: 600;">Camp Hours</td>
+                                <td style="padding: 1.25rem;">9:00 AM - 12:00 PM</td>
+                                <td style="padding: 1.25rem;">8:30 AM - 4:30 PM</td>
+                                <td style="padding: 1.25rem;">7:30 AM - 6:00 PM (Extended)</td>
                             </tr>
                             <tr style="border-bottom: 1px solid var(--border);">
-                                <td style="padding: 1.5rem 2rem; font-weight: 600;">Video Review</td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="minus"
-                                        style="opacity: 0.3;"></i></td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="check"
-                                        style="color: var(--success);"></i></td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="check"
-                                        style="color: var(--success);"></i></td>
+                                <td style="padding: 1.25rem; font-weight: 600;">Hot Lunch & Snacks</td>
+                                <td style="padding: 1.25rem; opacity: 0.5;">Snack Only</td>
+                                <td style="padding: 1.25rem;"><i data-lucide="check" style="color: var(--primary);"></i> Included</td>
+                                <td style="padding: 1.25rem;"><i data-lucide="check" style="color: var(--primary);"></i> Included Premium</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 1.25rem; font-weight: 600;">Parent Portal & Photos</td>
+                                <td style="padding: 1.25rem;"><i data-lucide="check" style="color: var(--primary);"></i> Included</td>
+                                <td style="padding: 1.25rem;"><i data-lucide="check" style="color: var(--primary);"></i> Included</td>
+                                <td style="padding: 1.25rem;"><i data-lucide="check" style="color: var(--primary);"></i> Priority Daily Updates</td>
                             </tr>
                             <tr>
-                                <td style="padding: 1.5rem 2rem; font-weight: 600;">Priority Support</td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="minus"
-                                        style="opacity: 0.3;"></i></td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="minus"
-                                        style="opacity: 0.3;"></i></td>
-                                <td style="padding: 1.5rem 2rem; text-align: center;"><i data-lucide="check"
-                                        style="color: var(--success);"></i></td>
+                                <td style="padding: 1.25rem; font-weight: 600;">Camp T-Shirt & Gear Kit</td>
+                                <td style="padding: 1.25rem;">Basic T-Shirt</td>
+                                <td style="padding: 1.25rem;">Full Gear Pack</td>
+                                <td style="padding: 1.25rem; color: var(--primary); font-weight: 700;">Deluxe Gear & Backpack</td>
                             </tr>
                         </tbody>
                     </table>
@@ -187,23 +270,16 @@
             </div>
         </section>
 
-        <!-- Section 5: Premium CTA (Centered Stack) -->
-        <section style="background: var(--primary); padding: 8rem 0; text-align: center; color: white;">
-                <div class="container">
-                    <div class="reveal-zoom" style="max-width: 800px; margin: 0 auto;">
-                        <h2
-                            style="font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 2rem; color: white;">
-                            Ready
-                            for a better-behaved companion?</h2>
-                        <p style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 3.5rem; line-height: 1.6;">Join
-                            hundreds of happy households who have transformed their lives through our behavioral science
-                            protocols. Your dog's potential is just one session away.</p>
-                        <a href="pricing.html" class="btn btn-primary"
-                            style="padding: 1.5rem 3rem; font-size: 1.1rem; border-radius: 50px; background: white; color: var(--primary); border: none;">Book
-                            Your Initial Session</a>
-                    </div>
+        <!-- Section: CTA -->
+        <section style="background: linear-gradient(135deg, var(--forest-green) 0%, #0F2D26 100%); color: white; padding: 6rem 0; text-align: center;">
+            <div class="container">
+                <div class="reveal-zoom">
+                    <h2 style="color: #FFFFFF !important; margin-bottom: 1.5rem;">Ready to Book Your Child's Camp Package?</h2>
+                    <p style="font-size: 1.25rem; opacity: 0.95; margin-bottom: 3rem; color: var(--soft-sand) !important;">Flexible weekly tuition plans available with early-bird discounts.</p>
+                    <a href="pricing.html" class="btn btn-primary" style="background: var(--coral); color: white !important; padding: 1.25rem 3.5rem; font-size: 1.1rem; border: none; display: inline-block;">View Pricing Plans</a>
                 </div>
-            </section>
+            </div>
+        </section>
     </main>
 
     <!-- 🦶 FOOTER -->
@@ -212,10 +288,9 @@
             <div class="footer-grid" style="margin-bottom: 5rem;">
                 <div>
                     <a href="index.html" class="footer-logo">
-                        <i data-lucide="dog"></i> Pawsome
+                        <i data-lucide="tent"></i> Camp Explorers
                     </a>
-                    <p style="opacity: 0.7; margin-bottom: 2rem; max-width: 300px;">Setting the elite standard for
-                        in-home canine training through empathy and modern behavioral science.</p>
+                    <p style="opacity: 0.7; margin-bottom: 2rem; max-width: 300px;">Setting the gold standard for kids' summer activity camps through sports, fine arts, coding, and outdoor exploration.</p>
                     <div class="social-links">
                         <a href="#"><i data-lucide="instagram"></i></a>
                         <a href="#"><i data-lucide="facebook"></i></a>
@@ -227,31 +302,31 @@
                     <h4 style="margin-bottom: 1.5rem;">Explore</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
                         <li><a href="index.html#testimonials">Success Stories</a></li>
-                        <li><a href="programs.html">Elite Programs</a></li>
+                        <li><a href="programs.html">Summer Programs</a></li>
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="services.html">Services</a></li>
+                        <li><a href="services.html">Services & Packages</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1.5rem;">Legal</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
-                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="pricing.html">Pricing & Fees</a></li>
                         <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1.5rem;">Contact</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
-                        <li><i data-lucide="map-pin"></i> 123 Dog Lane, NY</li>
-                        <li><i data-lucide="phone"></i> (555) 123-PAWS</li>
-                        <li><i data-lucide="mail"></i> hello@pawsome.com</li>
+                        <li><i data-lucide="map-pin"></i> 123 Camp Adventure Way, NY</li>
+                        <li><i data-lucide="phone"></i> (555) 888-CAMP</li>
+                        <li><i data-lucide="mail"></i> info@campexplorers.com</li>
                     </ul>
                 </div>
             </div>
             <div
                 style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; text-align: center; opacity: 0.5; font-size: 0.9rem;">
-                &copy; 2026 Pawsome Branding. All rights reserved. Professional Dog Training.
+                &copy; 2026 Camp Explorers. All rights reserved. Kids Summer Camp & Activity Program.
             </div>
         </div>
     </footer>

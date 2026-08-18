@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pricing | Investment in Behavior</title>
+    <title>Pricing & Tuition | Kids Summer Camp & Activity Program</title>
     <link rel="stylesheet" href="styles/main.css">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <script src="https://cdn.jsdelivr.net/npm/lucide@0.364.0/dist/umd/lucide.min.js"></script>
@@ -14,20 +14,17 @@
     <header>
         <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
             <a href="index.html" class="logo-brand">
-                <i data-lucide="dog"></i> Pawsome
+                <i data-lucide="tent"></i> Camp Explorers
             </a>
             <nav class="nav-links">
-                <div class="dropdown"><a href="javascript:void(0)" class="dropdown-trigger">Home <i
-                            data-lucide="chevron-down"></i></a>
-                    <div class="dropdown-menu"><a href="index.html">Home 1 (Classic)</a><a href="home-premium.html">Home
-                            2 (Premium)</a></div>
-                </div>
+                <a href="index.html">Home 1</a>
+                <a href="home-premium.html">Home 2</a>
                 <a href="about.html">About</a>
                 <a href="programs.html">Programs</a>
                 <a href="services.html">Services</a>
-                <a href="pricing.html">Pricing</a>
+                <a href="pricing.html" class="active">Pricing</a>
                 <a href="contact.html">Contact</a>
-                <a href="dashboard.html" style="font-weight: 600;">Dashboard</a>
+                <a href="dashboard.html" style="font-weight: 700;">Dashboard</a>
                 <!-- Toggles inside menu for mobile ONLY -->
                 <div class="mobile-show" style="gap: 1.5rem; margin-top: 1rem; margin-bottom: 2rem;">
                     <button id="theme-toggle-mob" class="btn" title="Change Theme"
@@ -57,105 +54,215 @@
     </header>
 
     <main>
-        <!-- Section 1: Hero (Pricing) -->
-        <section class="hero-section reveal-zoom"
-            style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.pexels.com/photos/3628100/pexels-photo-3628100.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 12rem 0; color: white; text-align: center; width: 100%;">
-            <div class="container">
-                <h1 style="color: white; font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 2.5rem;">The Best
-                    Investment You'll Ever Make</h1>
-                <p style="font-size: 1.25rem; opacity: 0.9; max-width: 800px; margin: 0 auto;">Transparent pathways for
-                    elite behavioral coaching. We bring elite results directly to your living room.</p>
-            </div>
-        </section>
+        <!-- Section 1: Ticket-Inspired Pricing Hero (Pricing) -->
+        <section style="padding: 9rem 0 6rem; background: var(--bg); position: relative; overflow: hidden;">
+            <div class="blob-bg-1" style="top: 0%; left: -5%; background: radial-gradient(circle, rgba(246, 196, 83, 0.25) 0%, transparent 70%);"></div>
+            <div class="container" style="position: relative; z-index: 2;">
+                <!-- Hero Split Layout with Photography Banner & Floating Value Badges -->
+                <div class="grid-resp-2" style="align-items: center; gap: 3.5rem; margin-bottom: 4rem;">
+                    <div class="reveal-left">
+                        <div style="display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap; margin-bottom: 1rem;">
+                            <span class="badge-summer float-bob" style="background: var(--sun-yellow); color: var(--forest-green); font-weight: 800;">
+                                <i data-lucide="ticket" style="width: 16px; color: var(--forest-green);"></i> SIMPLE • FLEXIBLE • TRANSPARENT
+                            </span>
+                            <span class="badge-forest">All-Inclusive Tuition</span>
+                        </div>
 
-        <!-- Section 2: Pricing Table -->
-        <section>
-            <div class="container">
-                <div class="grid-3 stagger-container">
-                    <div class="card reveal-left" style="text-align: center; padding-top: 3.5rem !important;">
-                        <span style="opacity: 0.5; font-weight: 600; text-transform: uppercase;">Evaluation</span>
-                        <h2 style="margin: 1.5rem 0;">$149</h2>
-                        <ul
-                            style="margin-bottom: 3rem; opacity: 0.8; display: flex; flex-direction: column; align-items: flex-start; width: max-content; margin-left: auto; margin-right: auto; gap: 1rem;">
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> In-home
-                                Behavioral Audit</li>
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> 90-minute
-                                session</li>
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Detailed
-                                Roadmap</li>
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Digital
-                                Training Companion</li>
-                        </ul>
-                        <button class="btn btn-secondary" style="width: 100%; padding: 1.1rem; margin-top: auto;">Book Audit</button>
+                        <h1 style="margin: 0.75rem 0 1.25rem; color: var(--text);">A Summer Worth Investing In.</h1>
+
+                        <p style="font-size: 1.15rem; font-weight: 500; opacity: 0.88; line-height: 1.7; margin-bottom: 1.75rem;">
+                            Flexible weekly and full-summer enrollment options with zero hidden fees. All chef-prepared organic meals, camp gear kits, and specialized activity tracks included.
+                        </p>
+
+                        <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center;">
+                            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 0.95rem; color: var(--forest-green);">
+                                <i data-lucide="check-circle-2" style="color: var(--coral); width: 20px;"></i> 100% Money-Back First Day
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 0.95rem; color: var(--forest-green);">
+                                <i data-lucide="check-circle-2" style="color: var(--coral); width: 20px;"></i> 15% Sibling Discount
+                            </div>
+                        </div>
                     </div>
-                    <div class="card blur-in"
-                        style="text-align: center; border-color: var(--primary); background: var(--secondary); color: white; padding-top: 5rem !important; position: relative; transform: scale(1.05); z-index: 2;">
-                        <span
-                            style="background: var(--primary); color: white; padding: 0.4rem 1.2rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600; position: absolute; top: 1.5rem; left: 50%; transform: translateX(-50%);">Most
-                            Popular</span>
-                        <span style="opacity: 0.7; font-weight: 600; text-transform: uppercase;">Premium Growth</span>
-                        <h2 style="margin: 1.5rem 0; color: white;">$599</h2>
-                        <ul
-                             style="margin-bottom: 4rem; opacity: 0.9; display: flex; flex-direction: column; align-items: flex-start; width: max-content; margin-left: auto; margin-right: auto; gap: 1rem; color: white;">
-                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> 4 Intensive
-                                 In-home visits</li>
-                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Full
-                                 Dashboard access</li>
-                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i>
-                                 Personalized Video Review</li>
-                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Priority
-                                 Scheduling</li>
-                        </ul>
-                        <button class="btn btn-primary" style="width: 100%; padding: 1.1rem; margin-top: auto;">Start Training</button>
+
+                    <div class="reveal-right" style="position: relative;">
+                        <div style="position: relative; border-radius: 28px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 20px 40px rgba(23,63,53,0.12);">
+                            <img src="https://images.pexels.com/photos/8613312/pexels-photo-8613312.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Happy Campers at Summer Camp" style="width: 100%; height: 320px; object-fit: cover;">
+                            
+                            <!-- Floating Badge on Pricing Image -->
+                            <div style="position: absolute; bottom: 1.5rem; left: 1.5rem; background: rgba(23, 63, 53, 0.9); backdrop-filter: blur(10px); color: white; padding: 0.75rem 1.25rem; border-radius: 18px; display: flex; align-items: center; gap: 0.75rem;" class="float-bob">
+                                <i data-lucide="sparkles" style="color: var(--sun-yellow); width: 22px; height: 22px;"></i>
+                                <div>
+                                    <div style="font-size: 0.85rem; font-weight: 800;">No Hidden Add-On Fees</div>
+                                    <div style="font-size: 0.7rem; opacity: 0.85;">Meals & Gear Always Included</div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="card reveal-right" style="text-align: center; padding-top: 3.5rem !important;">
-                        <span style="opacity: 0.5; font-weight: 600; text-transform: uppercase;">Elite Mastery</span>
-                        <h2 style="margin: 1.5rem 0;">$999</h2>
-                        <ul
-                            style="margin-bottom: 3rem; opacity: 0.8; display: flex; flex-direction: column; align-items: flex-start; width: max-content; margin-left: auto; margin-right: auto; gap: 1rem;">
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> 8 Intensive
-                                In-home visits</li>
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Lifetime
-                                Support Group</li>
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Custom
-                                Equipment Set</li>
-                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
-                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Advanced
-                                Desensitization</li>
-                        </ul>
-                        <button class="btn btn-secondary" style="width: 100%; padding: 1.1rem; margin-top: auto;">Master Enrollment</button>
+                </div>
+
+                <!-- 3 Ticket-Style Pricing Cards -->
+                <div class="ticket-card-grid reveal-up">
+                    <!-- Ticket Pass 1: Day Pass -->
+                    <div class="ticket-card">
+                        <div class="ticket-notch-left"></div>
+                        <div class="ticket-notch-right"></div>
+                        <div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                <span class="badge-teal" style="font-size: 0.75rem;">FLEXIBLE ENTRY</span>
+                                <span style="font-weight: 800; font-size: 0.75rem; opacity: 0.6; letter-spacing: 0.1em;">TICKET #01</span>
+                            </div>
+                            <h3 style="font-size: 1.5rem; color: var(--text); margin-bottom: 0.5rem;">CAMP DAY PASS</h3>
+                            <div style="display: flex; align-items: baseline; gap: 0.4rem; margin-bottom: 1.5rem;">
+                                <span style="font-size: 2.8rem; font-weight: 800; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--forest-green);">$75</span>
+                                <span style="font-size: 0.9rem; font-weight: 600; opacity: 0.7;">/ day</span>
+                            </div>
+                            <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.92rem; opacity: 0.9;">
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Single day drop-in access</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> 1 Choice activity track</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Hot organic lunch included</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="ticket-barcode">
+                                <span style="width: 2px;"></span><span style="width: 4px;"></span><span style="width: 1px;"></span><span style="width: 3px;"></span><span style="width: 2px;"></span><span style="width: 5px;"></span><span style="width: 2px;"></span><span style="width: 3px;"></span>
+                            </div>
+                            <a href="dashboard.html" class="btn btn-secondary" style="width: 100%; text-align: center; margin-top: 1rem;">Book Day Pass</a>
+                        </div>
+                    </div>
+
+                    <!-- Ticket Pass 2: Adventure Week (Featured Plan) -->
+                    <div class="ticket-card featured">
+                        <div class="ticket-notch-left"></div>
+                        <div class="ticket-notch-right"></div>
+                        <div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                <span class="badge-summer" style="background: var(--sun-yellow); color: var(--forest-green); font-weight: 800; font-size: 0.75rem;">MOST POPULAR</span>
+                                <span style="font-weight: 800; font-size: 0.75rem; color: var(--coral); letter-spacing: 0.1em;">TICKET #02</span>
+                            </div>
+                            <h3 style="font-size: 1.5rem; color: var(--text); margin-bottom: 0.5rem;">ADVENTURE WEEK</h3>
+                            <div style="display: flex; align-items: baseline; gap: 0.4rem; margin-bottom: 1.5rem;">
+                                <span style="font-size: 2.8rem; font-weight: 800; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--coral);">$349</span>
+                                <span style="font-size: 0.9rem; font-weight: 600; opacity: 0.7;">/ week</span>
+                            </div>
+                            <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.92rem; opacity: 0.9;">
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Full week pass (Mon – Fri)</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> 2 Activity tracks + Field trip</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Official Camp Gear kit</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Parent Portal live app updates</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="ticket-barcode">
+                                <span style="width: 3px;"></span><span style="width: 2px;"></span><span style="width: 5px;"></span><span style="width: 1px;"></span><span style="width: 4px;"></span><span style="width: 2px;"></span><span style="width: 3px;"></span><span style="width: 6px;"></span>
+                            </div>
+                            <a href="dashboard.html" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll for Week</a>
+                        </div>
+                    </div>
+
+                    <!-- Ticket Pass 3: Full Summer Pass -->
+                    <div class="ticket-card">
+                        <div class="ticket-notch-left"></div>
+                        <div class="ticket-notch-right"></div>
+                        <div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                <span class="badge-forest" style="font-size: 0.75rem;">BEST VALUE</span>
+                                <span style="font-weight: 800; font-size: 0.75rem; opacity: 0.6; letter-spacing: 0.1em;">TICKET #03</span>
+                            </div>
+                            <h3 style="font-size: 1.5rem; color: var(--text); margin-bottom: 0.5rem;">FULL SUMMER</h3>
+                            <div style="display: flex; align-items: baseline; gap: 0.4rem; margin-bottom: 1.5rem;">
+                                <span style="font-size: 2.8rem; font-weight: 800; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--forest-green);">$1,299</span>
+                                <span style="font-size: 0.9rem; font-weight: 600; opacity: 0.7;">/ season</span>
+                            </div>
+                            <ul style="list-style: none; padding: 0; margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.92rem; opacity: 0.9;">
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Unlimited 8-week season pass</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Access to all 4 activity tracks</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> Priority registration & shuttle seat</li>
+                                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--coral);"></i> 15% Sibling family discount</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="ticket-barcode">
+                                <span style="width: 2px;"></span><span style="width: 5px;"></span><span style="width: 2px;"></span><span style="width: 4px;"></span><span style="width: 1px;"></span><span style="width: 3px;"></span><span style="width: 5px;"></span><span style="width: 2px;"></span>
+                            </div>
+                            <a href="dashboard.html" class="btn btn-secondary" style="width: 100%; text-align: center; margin-top: 1rem;">Get Full Pass</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section 3: Feature Detail (IMAGE) -->
+        <!-- Section 2: Pricing Table -->
+        <section style="background: var(--bg);">
+            <div class="container">
+                <div class="grid-3 stagger-container">
+                    <div class="card reveal-left" style="text-align: center; padding-top: 3.5rem !important; display: flex; flex-direction: column;">
+                        <span style="opacity: 0.5; font-weight: 600; text-transform: uppercase;">Weekly Explorer</span>
+                        <h2 style="margin: 1.5rem 0;">$199<span style="font-size: 1rem; opacity: 0.7;">/week</span></h2>
+                        <ul
+                            style="margin-bottom: 3rem; opacity: 0.8; display: flex; flex-direction: column; align-items: flex-start; width: max-content; margin-left: auto; margin-right: auto; gap: 1rem;">
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                      data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> 1 Specialty Activity Track</li>
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                      data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Half-Day (9 AM - 12 PM)</li>
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                      data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Parent Dashboard Access</li>
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                      data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Camp T-Shirt Included</li>
+                        </ul>
+                        <a href="dashboard.html" class="btn btn-secondary" style="width: 100%; padding: 1.1rem; margin-top: auto;">Enroll Weekly</a>
+                    </div>
+                    <div class="card blur-in"
+                        style="text-align: center; border-color: var(--primary); background: var(--secondary); color: white; padding-top: 5rem !important; position: relative; transform: scale(1.05); z-index: 2; display: flex; flex-direction: column;">
+                        <span
+                            style="background: var(--primary); color: white; padding: 0.4rem 1.2rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600; position: absolute; top: 1.5rem; left: 50%; transform: translateX(-50%);">Most Popular</span>
+                        <span style="opacity: 0.7; font-weight: 600; text-transform: uppercase;">Full Summer Adventurer</span>
+                        <h2 style="margin: 1.5rem 0; color: white;">$699<span style="font-size: 1rem; opacity: 0.7;">/month</span></h2>
+                        <ul
+                             style="margin-bottom: 4rem; opacity: 0.9; display: flex; flex-direction: column; align-items: flex-start; width: max-content; margin-left: auto; margin-right: auto; gap: 1rem; color: white;">
+                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> 2 Activity Tracks per day</li>
+                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Full-Day (8:30 AM - 4:30 PM)</li>
+                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Hot Lunch & Snacks Included</li>
+                             <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                     data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Daily Photo Updates & Badges</li>
+                        </ul>
+                        <a href="dashboard.html" class="btn btn-primary" style="width: 100%; padding: 1.1rem; margin-top: auto;">Enroll Adventurer</a>
+                    </div>
+                    <div class="card reveal-right" style="text-align: center; padding-top: 3.5rem !important; display: flex; flex-direction: column;">
+                        <span style="opacity: 0.5; font-weight: 600; text-transform: uppercase;">Elite All-Access Pass</span>
+                        <h2 style="margin: 1.5rem 0;">$1,199<span style="font-size: 1rem; opacity: 0.7;">/season</span></h2>
+                        <ul
+                            style="margin-bottom: 3rem; opacity: 0.8; display: flex; flex-direction: column; align-items: flex-start; width: max-content; margin-left: auto; margin-right: auto; gap: 1rem;">
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Unlimited Activity Tracks</li>
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Extended Care (7:30 AM - 6:00 PM)</li>
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> Deluxe Gear Kit & Backpack</li>
+                            <li style="white-space: nowrap; display: flex; align-items: center; gap: 0.5rem;"><i
+                                    data-lucide="check" style="color: var(--primary); min-width: 18px;"></i> 1-on-1 Mentor Guidance</li>
+                        </ul>
+                        <a href="dashboard.html" class="btn btn-secondary" style="width: 100%; padding: 1.1rem; margin-top: auto;">Get All-Access Pass</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- Section 4: Process -->
-        <section>
+        <section style="background: var(--card-bg);">
             <div class="container" style="text-align: center;">
                 <div class="reveal-zoom">
-                    <h2 style="margin-bottom: 4rem;">How to Begin Your Journey</h2>
+                    <h2 style="margin-bottom: 4rem;">How to Begin Your Camp Journey</h2>
                     <div class="grid-3" style="gap: 3rem;">
                         <div class="card" style="text-align: center; padding: 3rem 2rem;">
                             <div
                                 style="background: var(--bg); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
                                 <i data-lucide="clipboard-list" style="width: 40px; height: 40px;"></i>
                             </div>
-                            <h3 style="margin-bottom: 1rem;">Pick Plan</h3>
-                            <p style="opacity: 0.7; font-size: 0.95rem;">Select the roadmap that aligns with your dog's
-                                specific needs.</p>
+                            <h3 style="margin-bottom: 1rem;">Pick Track & Dates</h3>
+                            <p style="opacity: 0.7; font-size: 0.95rem;">Select sports, fine arts, coding, or nature for your preferred camp weeks.</p>
                         </div>
                         <div class="card" style="text-align: center; padding: 3rem 2rem;">
                             <div
@@ -163,29 +270,27 @@
                                 <i data-lucide="shield-check" style="width: 40px; height: 40px;"></i>
                             </div>
                             <h3 style="margin-bottom: 1rem;">Secure Payment</h3>
-                            <p style="opacity: 0.7; font-size: 0.95rem;">Encrypted processing via our high-fidelity
-                                member portal.</p>
+                            <p style="opacity: 0.7; font-size: 0.95rem;">Encrypted processing and flexible payment plans via our Parent Dashboard.</p>
                         </div>
                         <div class="card" style="text-align: center; padding: 3rem 2rem;">
                             <div
                                 style="background: var(--bg); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
-                                <i data-lucide="home" style="width: 40px; height: 40px;"></i>
+                                <i data-lucide="tent" style="width: 40px; height: 40px;"></i>
                             </div>
-                            <h3 style="margin-bottom: 1rem;">First Visit</h3>
-                            <p style="opacity: 0.7; font-size: 0.95rem;">Our training experts arrive at your door to
-                                begin the transformation.</p>
+                            <h3 style="margin-bottom: 1rem;">Camper Welcome Day</h3>
+                            <p style="opacity: 0.7; font-size: 0.95rem;">Drop off your child on Day 1 for an inspiring summer adventure!</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section 5: FAQs (Accordion) -->
+        <!-- Section 5: FAQs -->
         <section style="background: var(--bg);">
             <div class="container">
                 <div class="reveal-up" style="text-align: center; margin-bottom: 5rem;">
                     <span
-                        style="color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Common
+                        style="color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Parent
                         Questions</span>
                     <h2 style="margin-top: 1rem;">Everything You Need to Know</h2>
                 </div>
@@ -195,14 +300,12 @@
                         style="background: var(--card-bg); border-radius: 16px; margin-bottom: 1.5rem; overflow: hidden; border: 1px solid var(--border);">
                         <button class="faq-trigger"
                             style="width: 100%; padding: 2rem; border: none; background: none; display: flex; justify-content: space-between; align-items: center; cursor: pointer; color: var(--text); font-weight: 600; font-size: 1.1rem; text-align: left;">
-                            <span>What is included in the in-home behavioral audit?</span>
+                            <span>What age groups are accepted at Camp Explorers?</span>
                             <i data-lucide="chevron-down" class="faq-icon" style="transition: transform 0.3s ease;"></i>
                         </button>
                         <div class="faq-content" style="max-height: 0; overflow: hidden; transition: all 0.3s ease;">
                             <div style="padding: 0 2rem 2rem; opacity: 0.7; line-height: 1.8;">
-                                Our 90-minute audit includes a comprehensive behavioral assessment, environmental setup
-                                review, and a personalized roadmap detailing exactly how we'll bridge the gap between
-                                your dog's current state and your training goals.
+                                We welcome children ages 5 to 16, organized into Junior (5-8), Intermediate (9-12), and Senior Leadership (13-16) camper pods for optimal peer interaction.
                             </div>
                         </div>
                     </div>
@@ -211,14 +314,12 @@
                         style="background: var(--card-bg); border-radius: 16px; margin-bottom: 1.5rem; overflow: hidden; border: 1px solid var(--border);">
                         <button class="faq-trigger"
                             style="width: 100%; padding: 2rem; border: none; background: none; display: flex; justify-content: space-between; align-items: center; cursor: pointer; color: var(--text); font-weight: 600; font-size: 1.1rem; text-align: left;">
-                            <span>How long are the training sessions?</span>
+                            <span>What is the staff-to-camper ratio?</span>
                             <i data-lucide="chevron-down" class="faq-icon" style="transition: transform 0.3s ease;"></i>
                         </button>
                         <div class="faq-content" style="max-height: 0; overflow: hidden; transition: all 0.3s ease;">
                             <div style="padding: 0 2rem 2rem; opacity: 0.7; line-height: 1.8;">
-                                Standard sessions are 60 minutes long. The initial evaluation is longer (90 minutes) to
-                                allow for a deep-dive behavioral analysis. We focus on efficiency ensure we the most out
-                                of every minute.
+                                We maintain a low ratio of 1:6 for younger kids and 1:8 for older campers to ensure personalized guidance, safety, and engagement across all sports, art, and coding activities.
                             </div>
                         </div>
                     </div>
@@ -227,14 +328,12 @@
                         style="background: var(--card-bg); border-radius: 16px; margin-bottom: 1.5rem; overflow: hidden; border: 1px solid var(--border);">
                         <button class="faq-trigger"
                             style="width: 100%; padding: 2rem; border: none; background: none; display: flex; justify-content: space-between; align-items: center; cursor: pointer; color: var(--text); font-weight: 600; font-size: 1.1rem; text-align: left;">
-                            <span>Do you provide digital training support?</span>
+                            <span>How does the Parent Portal handle enrollments and payments?</span>
                             <i data-lucide="chevron-down" class="faq-icon" style="transition: transform 0.3s ease;"></i>
                         </button>
                         <div class="faq-content" style="max-height: 0; overflow: hidden; transition: all 0.3s ease;">
                             <div style="padding: 0 2rem 2rem; opacity: 0.7; line-height: 1.8;">
-                                Yes! Every client receives access to our Pawsome Portal, which includes video libraries,
-                                homework tracking, and direct messaging with your trainer for support between in-home
-                                visits.
+                                Our interactive Parent Dashboard allows parents to browse activity camps, select camp dates, track enrollment status, manage fee payments, and view daily counselor photo updates online.
                             </div>
                         </div>
                     </div>
@@ -243,14 +342,12 @@
                         style="background: var(--card-bg); border-radius: 16px; margin-bottom: 1.5rem; overflow: hidden; border: 1px solid var(--border);">
                         <button class="faq-trigger"
                             style="width: 100%; padding: 2rem; border: none; background: none; display: flex; justify-content: space-between; align-items: center; cursor: pointer; color: var(--text); font-weight: 600; font-size: 1.1rem; text-align: left;">
-                            <span>What happens if I need to reschedule?</span>
+                            <span>What happens if we need to reschedule a camp week?</span>
                             <i data-lucide="chevron-down" class="faq-icon" style="transition: transform 0.3s ease;"></i>
                         </button>
                         <div class="faq-content" style="max-height: 0; overflow: hidden; transition: all 0.3s ease;">
                             <div style="padding: 0 2rem 2rem; opacity: 0.7; line-height: 1.8;">
-                                We understand life happens. You can reschedule any session with at least 48 hours'
-                                notice through your member portal. Within 48 hours, a small rescheduling fee may apply
-                                to respect our trainers' time.
+                                You can reschedule any camp week up to 14 days prior to the start date directly through your Parent Dashboard with zero penalty fees.
                             </div>
                         </div>
                     </div>
@@ -258,19 +355,17 @@
             </div>
         </section>
 
-        <!-- Section 6: Premium CTA (Centered Stack) -->
+        <!-- Section 6: CTA -->
         <section
-            style="background: linear-gradient(135deg, var(--bg-dark), var(--primary)); padding: 8rem 0; text-align: center; color: white;">
+            style="background: linear-gradient(135deg, var(--forest-green) 0%, #0F2D26 100%); padding: 8rem 0; text-align: center; color: white;">
             <div class="container">
                 <div class="reveal-zoom" style="max-width: 800px; margin: 0 auto;">
                     <h2
-                        style="font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 2rem; color: white;">
-                        Ready to invest in your dog's future?</h2>
-                    <p style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 3.5rem; line-height: 1.6;">Don't wait for
-                        behavioral issues to escalate. Start your journey toward a calmer, happier household today.</p>
+                        style="font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 2rem; color: #FFFFFF !important;">
+                        Ready to invest in your child's summer?</h2>
+                    <p style="font-size: 1.25rem; opacity: 0.95; margin-bottom: 3.5rem; line-height: 1.6; color: var(--soft-sand) !important;">Don't wait for spots to fill up. Reserve your child's summer camp track today!</p>
                     <a href="contact.html" class="btn btn-primary"
-                        style="padding: 1.5rem 4rem; font-size: 1.2rem; background: white; color: var(--secondary); border-radius: 50px; border: none; width: fit-content; margin: 0 auto;">Get
-                        Started Now</a>
+                        style="padding: 1.25rem 3.5rem; font-size: 1.2rem; background: var(--coral); color: white !important; border-radius: 50px; border: none; width: fit-content; margin: 0 auto; display: inline-block;">Contact Camp Office</a>
                 </div>
             </div>
         </section>
@@ -282,10 +377,9 @@
             <div class="footer-grid" style="margin-bottom: 5rem;">
                 <div>
                     <a href="index.html" class="footer-logo">
-                        <i data-lucide="dog"></i> Pawsome
+                        <i data-lucide="tent"></i> Camp Explorers
                     </a>
-                    <p style="opacity: 0.7; margin-bottom: 2rem; max-width: 300px;">Setting the elite standard for
-                        in-home canine training through empathy and modern behavioral science.</p>
+                    <p style="opacity: 0.7; margin-bottom: 2rem; max-width: 300px;">Setting the gold standard for kids' summer activity camps through sports, fine arts, coding, and outdoor exploration.</p>
                     <div class="social-links">
                         <a href="#"><i data-lucide="instagram"></i></a>
                         <a href="#"><i data-lucide="facebook"></i></a>
@@ -297,31 +391,31 @@
                     <h4 style="margin-bottom: 1.5rem;">Explore</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
                         <li><a href="index.html#testimonials">Success Stories</a></li>
-                        <li><a href="programs.html">Elite Programs</a></li>
+                        <li><a href="programs.html">Summer Programs</a></li>
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="services.html">Services</a></li>
+                        <li><a href="services.html">Services & Packages</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1.5rem;">Legal</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
-                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="pricing.html">Pricing & Fees</a></li>
                         <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1.5rem;">Contact</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
-                        <li><i data-lucide="map-pin"></i> 123 Dog Lane, NY</li>
-                        <li><i data-lucide="phone"></i> (555) 123-PAWS</li>
-                        <li><i data-lucide="mail"></i> hello@pawsome.com</li>
+                        <li><i data-lucide="map-pin"></i> 123 Camp Adventure Way, NY</li>
+                        <li><i data-lucide="phone"></i> (555) 888-CAMP</li>
+                        <li><i data-lucide="mail"></i> info@campexplorers.com</li>
                     </ul>
                 </div>
             </div>
             <div
                 style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; text-align: center; opacity: 0.5; font-size: 0.9rem;">
-                &copy; 2026 Pawsome Branding. All rights reserved. Professional Dog Training.
+                &copy; 2026 Camp Explorers. All rights reserved. Kids Summer Camp & Activity Program.
             </div>
         </div>
     </footer>

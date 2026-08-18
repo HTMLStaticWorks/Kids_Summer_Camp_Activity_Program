@@ -4,25 +4,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Pawsome Story</title>
+    <title>About Us | Kids Summer Camp & Activity Program</title>
     <link rel="stylesheet" href="styles/main.css">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <script src="https://cdn.jsdelivr.net/npm/lucide@0.364.0/dist/umd/lucide.min.js"></script>
+    <style>
+        .history-timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        .history-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: var(--primary);
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 30px;
+            position: relative;
+            margin-bottom: 3rem;
+            width: 50%;
+        }
+
+        .timeline-item:nth-child(even) {
+            align-self: flex-end;
+            justify-content: flex-start;
+            padding-right: 0;
+            padding-left: 30px;
+            margin-left: 50%;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            right: -10px;
+            top: 15px;
+            width: 20px;
+            height: 20px;
+            background: var(--card-bg);
+            border: 4px solid var(--primary);
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            right: auto;
+            left: -10px;
+        }
+
+        @media (max-width: 768px) {
+            .history-timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                width: 100%;
+                margin-left: 0;
+                padding-left: 50px;
+                padding-right: 0;
+                justify-content: flex-start;
+            }
+
+            .timeline-dot,
+            .timeline-item:nth-child(even) .timeline-dot {
+                left: 10px;
+                right: auto;
+            }
+        }
+    </style>
 </head>
 
 <body>
     <header>
         <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
             <a href="index.html" class="logo-brand">
-                <i data-lucide="dog"></i> Pawsome
+                <i data-lucide="tent"></i> Camp Explorers
             </a>
             <nav class="nav-links">
-                <div class="dropdown"><a href="javascript:void(0)" class="dropdown-trigger">Home <i
-                            data-lucide="chevron-down"></i></a>
-                    <div class="dropdown-menu"><a href="index.html">Home 1 (Classic)</a><a href="home-premium.html">Home
-                            2 (Premium)</a></div>
-                </div>
-                <a href="about.html">About</a>
+                <a href="index.html">Home 1</a>
+                <a href="home-premium.html">Home 2</a>
+                <a href="about.html" class="active">About</a>
                 <a href="programs.html">Programs</a>
                 <a href="services.html">Services</a>
                 <a href="pricing.html">Pricing</a>
@@ -57,158 +129,218 @@
     </header>
 
     <main>
-        <!-- Section 1: Hero (About) -->
-        <section class="hero-section reveal-zoom"
-            style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/264005/pexels-photo-264005.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat; padding: 12rem 0; color: white; text-align: center; width: 100%;">
-            <div class="container">
-                <h1 style="color: white; font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 2rem;">A Legacy of
-                    Behavioral Excellence</h1>
-                <p style="font-size: 1.25rem; opacity: 0.9; max-width: 800px; margin: 0 auto;">Crafting the future of
-                    human-canine connection since 2011. Setting the elite standard in mobile dog training.</p>
-            </div>
-        </section>
+        <!-- Section 1: Editorial Storytelling Hero (About) -->
+        <section style="padding: 9rem 0 6rem; background: var(--bg); position: relative; overflow: hidden;">
+            <div class="blob-bg-1" style="top: 0%; left: -5%; background: radial-gradient(circle, rgba(101, 199, 208, 0.2) 0%, transparent 70%);"></div>
+            <div class="container" style="position: relative; z-index: 2;">
+                <div class="grid-resp-2" style="align-items: center; gap: 4rem;">
+                    <!-- Left Story Content Group -->
+                    <div class="reveal-left">
+                        <div style="margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                            <span class="badge-summer float-bob">
+                                <i data-lucide="heart" style="width: 16px; color: var(--forest-green);"></i> OUR STORY
+                            </span>
+                            <span class="badge-forest">10+ Years of Adventures</span>
+                        </div>
 
-        <!-- Section 2: Mission -->
-        <section>
-            <div class="container">
-                <div class="grid-resp-2">
-                    <div class="reveal-zoom" style="display: flex; justify-content: center;">
-                        <img src="assets/images/about-values.png" alt="Core Values"
-                            style="border-radius: 24px; box-shadow: 0 40px 80px rgba(0,0,0,0.15); width: 100%; max-width: 350px; height: auto;">
+                        <h1 style="margin-bottom: 1.25rem; color: var(--text);">We Create Summers Kids Remember.</h1>
+
+                        <p style="font-size: 1.15rem; line-height: 1.7; opacity: 0.9; margin-bottom: 2rem; font-weight: 500;">
+                            Founded with a vision to revolutionize youth summer programs, Camp Explorers combines STEM technology, fine arts expression, athletic development, and wilderness education into an enriching summer experience for curious minds.
+                        </p>
+
+                        <div style="display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center;">
+                            <a href="programs.html" class="btn btn-primary hero-btn">Explore Our Mission</a>
+                            <span class="camp-note">made for memories</span>
+                        </div>
                     </div>
-                    <div class="reveal-right">
-                        <span
-                            style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">Our
-                            Mission</span>
-                        <h2 style="margin: 1.5rem 0 2rem;">Connecting Packs Through Empathy</h2>
-                        <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2.5rem; line-height: 1.8;">Pawsome was
-                            founded on a simple belief: a happy dog is a well-behaved dog. We don't use harsh
-                            corrections or dominance myths; we use the modern science of motivation and reward to build
-                            lifelong cooperation.</p>
-                        <div class="grid-2" style="gap: 2rem;">
-                            <div style="border-left: 4px solid var(--primary); padding-left: 1.5rem;">
-                                <h4 style="margin-bottom: 0.5rem;">Force-Free</h4>
-                                <p style="font-size: 0.9rem; opacity: 0.7;">Ethics first, always.</p>
-                            </div>
-                            <div style="border-left: 4px solid var(--primary); padding-left: 1.5rem;">
-                                <h4 style="margin-bottom: 0.5rem;">Science-Led</h4>
-                                <p style="font-size: 0.9rem; opacity: 0.7;">Evidence-based results.</p>
-                            </div>
+
+                    <!-- Right Layered Photography Composition -->
+                    <div class="reveal-right" style="position: relative; height: 420px; display: flex; align-items: center; justify-content: center;">
+                        <!-- Main Outdoor Camp Image -->
+                        <img src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Campers Outdoors" style="width: 82%; height: 360px; object-fit: cover; border-radius: 28px; box-shadow: 0 20px 45px rgba(23, 63, 53, 0.15); border: 4px solid var(--white); position: absolute; left: 0; top: 0;">
+
+                        <!-- Secondary Overlapping Counselor Image -->
+                        <img src="https://images.pexels.com/photos/8613074/pexels-photo-8613074.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Counselor Activity" style="width: 55%; height: 240px; object-fit: cover; border-radius: 24px; box-shadow: 0 16px 36px rgba(0,0,0,0.2); border: 4px solid var(--sun-yellow); position: absolute; right: 0; bottom: 0; z-index: 3;" class="float-bob">
+
+                        <!-- Floating Stat Card -->
+                        <div style="position: absolute; top: 20px; right: 20px; z-index: 4; background: var(--card-bg); border: 2px solid var(--sky-blue); padding: 0.85rem 1.25rem; border-radius: 20px; box-shadow: 0 12px 30px rgba(0,0,0,0.12);" class="reveal-zoom">
+                            <div style="font-size: 1.25rem; font-weight: 800; color: var(--forest-green); font-family: 'Plus Jakarta Sans', sans-serif;">5,000+</div>
+                            <div style="font-size: 0.75rem; font-weight: 700; color: var(--coral);">HAPPY CAMPERS</div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section 3: Pillars of Excellence -->
+        <!-- Section 2: Story & Mission -->
+        <section style="background: var(--bg); padding: 6rem 0;">
+            <div class="container">
+                <div class="grid-resp-2" style="align-items: stretch; gap: 3.5rem;">
+                    <div class="reveal-left" style="display: flex; flex-direction: column; justify-content: center;">
+                        <span class="badge-summer float-bob" style="width: fit-content; margin-bottom: 1rem;">
+                            <i data-lucide="book-open" style="width: 16px; color: white;"></i> OUR STORY
+                        </span>
+                        <h2 style="margin: 0.5rem 0 1.5rem; color: var(--text);">Redefining Youth Summer Camps</h2>
+                        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.88; margin-bottom: 1.5rem;">Founded with a vision to revolutionize youth summer programs, Camp Explorers combines STEM technology, fine arts expression, athletic development, and wilderness education into an enriching summer experience.</p>
+                        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.88;">We believe every child possesses unique talents. By providing a safe, supportive, and energetic atmosphere, our certified counselors guide campers to discover new passions, build self-confidence, and forge lifelong friendships.</p>
+                    </div>
+                    <div class="reveal-right" style="display: flex; align-items: stretch; height: 100%;">
+                        <img src="https://images.pexels.com/photos/8613074/pexels-photo-8613074.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Camp Mission"
+                            style="border-radius: 28px; border: 1px solid var(--border); box-shadow: 0 20px 40px rgba(23,63,53,0.1); width: 100%; height: 100%; min-height: 380px; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Core Pillars -->
         <section style="background: var(--card-bg);">
             <div class="container">
-                <div class="reveal-up" style="text-align: center; margin-bottom: 6rem;">
-                    <span
-                        style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Our
-                        Foundation</span>
-                    <h2 style="margin-top: 1rem;">The Pawsome Philosophy</h2>
-                    <p style="opacity: 0.7; max-width: 600px; margin: 1rem auto 0;">Rooted in science, executed with
-                        love. Our three pillars of training excellence define every interaction.</p>
+                <div class="reveal-up" style="text-align: center; margin-bottom: 5rem;">
+                    <h2>Our 3 Core Camp Pillars</h2>
+                    <p style="opacity: 0.7;">The principles that guide every activity at Camp Explorers.</p>
                 </div>
-                <div class="grid-3 stagger-container" style="align-items: stretch;">
-                    <div class="card reveal-left" style="text-align: center; padding: 2.5rem;">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.pexels.com/photos/191353/pexels-photo-191353.jpeg"
-                                alt="Compassion">
+
+                <div class="grid-3">
+                    <div class="card reveal-left" style="text-align: center; padding: 3rem 2rem;">
+                        <div
+                            style="background: var(--bg); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
+                            <i data-lucide="sparkles" style="width: 40px; height: 40px;"></i>
                         </div>
-                        <h3 style="margin-bottom: 1.5rem;">Compassion</h3>
-                        <p style="opacity: 0.8; line-height: 1.7;">Compassion first in every session, building a bond
-                            beyond simple obedience and creating lasting trust.</p>
+                        <h3>Creative & STEM Innovation</h3>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Python coding, Lego robotics, oil painting, clay sculpting, and musical theater to spark young imaginations.</p>
                     </div>
-                    <div class="card blur-in" style="text-align: center; padding: 2.5rem;">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.pexels.com/photos/8499441/pexels-photo-8499441.jpeg" alt="Science" style="object-position: top;">
+
+                    <div class="card blur-in" style="text-align: center; padding: 3rem 2rem;">
+                        <div
+                            style="background: var(--bg); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
+                            <i data-lucide="trophy" style="width: 40px; height: 40px;"></i>
                         </div>
-                        <h3 style="margin-bottom: 1.5rem;">Science</h3>
-                        <p style="opacity: 0.8; line-height: 1.7;">Science-driven behavioral protocols based on the
-                            latest ethology research for measurable results.</p>
+                        <h3>Athletics & Team Spirit</h3>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Soccer leagues, basketball, swimming, and fun physical obstacle courses that build fitness and sportsmanship.</p>
                     </div>
-                    <div class="card reveal-right" style="text-align: center; padding: 2.5rem;">
-                        <div class="card-img-wrapper">
-                            <img src="https://images.pexels.com/photos/28346175/pexels-photo-28346175.jpeg"
-                                alt="Real-world">
+
+                    <div class="card reveal-right" style="text-align: center; padding: 3rem 2rem;">
+                        <div
+                            style="background: var(--bg); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; color: var(--primary);">
+                            <i data-lucide="trees" style="width: 40px; height: 40px;"></i>
                         </div>
-                        <h3 style="margin-bottom: 1.5rem;">Real-world</h3>
-                        <p style="opacity: 0.8; line-height: 1.7;">Real-world context in shared spaces where your dog
-                            actually lives, plays, and interacts with family.</p>
+                        <h3>Nature & Wilderness Quest</h3>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Guided nature hikes, ecology studies, wilderness survival basics, and outdoor environmental stewardship.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section 4: Team (REVERSED) -->
-        <section style="background: var(--bg);">
+        <!-- Section 3.5: Professional Trust & Safety Hero Banner -->
+        <section class="hero-safety-banner reveal-zoom">
             <div class="container">
-                <div class="grid-resp-2 grid-reverse">
-                    <div class="reveal-up">
-                        <span
-                            style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px;">The
-                            Core Team</span>
-                        <h2 style="margin: 1.5rem 0 2.5rem;">The Minds Behind Pawsome</h2>
-                        <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 3rem; line-height: 1.8;">Our
-                            administrative and training team is a collective of veterinary professionals, behavioral
-                            scientists, and lifelong dog lovers. We collaborate daily to refine our curriculum and
-                            provide the highest level of support.</p>
-                        <div class="grid-2" style="gap: 1.5rem; margin-bottom: 2rem;">
-                            <div class="card" style="padding: 1.5rem; background: var(--card-bg); text-align: center;">
-                                <h4 style="color: var(--primary); font-size: 1.5rem;">15+ Years</h4>
-                                <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 0.5rem;">Collective Expertise
-                                </p>
-                            </div>
-                            <div class="card" style="padding: 1.5rem; background: var(--card-bg); text-align: center;">
-                                <h4 style="color: var(--primary); font-size: 1.5rem;">Elite CPR</h4>
-                                <p style="font-size: 0.85rem; opacity: 0.6; margin-top: 0.5rem;">First Aid Certified</p>
-                            </div>
+                <div style="display: flex; gap: 3rem; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+                    <div style="max-width: 650px;">
+                        <span class="badge-summer" style="background: rgba(255,255,255,0.15); color: white; border: 1px solid rgba(255,255,255,0.3);">
+                            <i data-lucide="shield-check" style="width: 18px; color: var(--accent);"></i> Uncompromising Safety Commitment
+                        </span>
+                        <h2 style="color: white; margin: 1.5rem 0 1rem;">Parent Peace of Mind is Our #1 Priority</h2>
+                        <p style="opacity: 0.9; font-size: 1.1rem; line-height: 1.7;">
+                            Every counselor undergoes rigorous FBI background checks, annual pediatric CPR/First-Aid re-certification, and child protection training. Full-time registered nurses monitor all camp sites.
+                        </p>
+                        <div class="trust-badge-row">
+                            <div class="trust-pill"><i data-lucide="shield" style="color: var(--secondary);"></i> FBI Background Checked</div>
+                            <div class="trust-pill"><i data-lucide="heart-pulse" style="color: var(--primary);"></i> Pediatric CPR Certified</div>
+                            <div class="trust-pill"><i data-lucide="user-check" style="color: var(--accent);"></i> 1:5 Counselor Ratio</div>
                         </div>
                     </div>
-                    <div class="reveal-zoom" style="display: flex; justify-content: center;">
-                        <img src="https://images.pexels.com/photos/8327660/pexels-photo-8327660.jpeg"
-                            alt="Team Collaboration"
-                            style="border-radius: 24px; box-shadow: 0 40px 80px -20px rgba(0,0,0,0.25); width: 100%; max-width: 350px; height: auto;">
+                    <div style="background: rgba(255,255,255,0.05); border: 2px solid rgba(255,255,255,0.15); border-radius: 32px; padding: 2.5rem; text-align: center; backdrop-filter: blur(12px); min-width: 280px;">
+                        <i data-lucide="award" style="width: 64px; height: 64px; color: var(--accent); margin-bottom: 1rem;"></i>
+                        <h3 style="color: white; margin-bottom: 0.5rem;">ACA Accredited</h3>
+                        <p style="font-size: 0.9rem; opacity: 0.8; color: white;">Certified by American Camp Association since 2008</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Section 5: Timeline/Journey -->
+        <!-- Section 4: Leadership Team -->
         <section style="background: var(--bg);">
             <div class="container">
-                <div class="blur-in" style="text-align: center; margin-bottom: 6rem;">
-                    <span
-                        style="color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Milestones</span>
-                    <h2 style="margin-top: 1rem;">The Pawsome Journey</h2>
-                    <p style="opacity: 0.7; margin-top: 1rem;">A decade of growth and dedication to canine welfare.</p>
+                <div class="reveal-zoom" style="text-align: center; margin-bottom: 5rem;">
+                    <h2>Experienced Educators & Counselors</h2>
+                    <p style="opacity: 0.7;">Background-checked, CPR-certified youth leaders passionate about child development.</p>
                 </div>
-                <div class="grid-4 stagger-container" style="text-align: center;">
-                    <div class="reveal-left">
-                        <h1 style="color: var(--primary); font-size: 3rem;">2011</h1>
-                        <p style="font-weight: 800; margin-bottom: 1rem;">Founded</p>
-                        <p style="font-size: 0.9rem; opacity: 0.7;">Started with a mission to help reactive rescues in
-                            New York City.</p>
+
+                <div class="grid-3">
+                    <div class="card reveal-left" style="text-align: center;">
+                        <img src="https://images.pexels.com/photos/8613093/pexels-photo-8613093.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Elena Vance"
+                            style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin: 0 auto 1.5rem; border: 4px solid var(--primary);">
+                        <h3>Elena Vance, M.Ed.</h3>
+                        <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Camp Director</p>
+                        <p style="opacity: 0.7; font-size: 0.9rem;">15+ years empowering youth through experiential learning and creative outdoor programs.</p>
                     </div>
-                    <div class="reveal">
-                        <h1 style="color: var(--primary); font-size: 3rem;">2016</h1>
-                        <p style="font-weight: 800; margin-bottom: 1rem;">Expansion</p>
-                        <p style="font-size: 0.9rem; opacity: 0.7;">Recognized as the leading mobile training agency in
-                            the tri-state area.</p>
+
+                    <div class="card blur-in" style="text-align: center;">
+                        <img src="https://images.pexels.com/photos/8613300/pexels-photo-8613000.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Marcus Rivera"
+                            style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin: 0 auto 1.5rem; border: 4px solid var(--primary);">
+                        <h3>Marcus Rivera</h3>
+                        <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Sports & Athletics Head</p>
+                        <p style="opacity: 0.7; font-size: 0.9rem;">Former collegiate athlete dedicated to youth physical conditioning, team spirit, and sportsmanship.</p>
                     </div>
-                    <div class="reveal">
-                        <h1 style="color: var(--primary); font-size: 3rem;">2021</h1>
-                        <p style="font-weight: 800; margin-bottom: 1rem;">Tech Launch</p>
-                        <p style="font-size: 0.9rem; opacity: 0.7;">Released the Pawsome Portal for 24/7 digital
-                            homework support.</p>
+
+                    <div class="card reveal-right" style="text-align: center;">
+                        <img src="https://images.pexels.com/photos/8613268/pexels-photo-8613268.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dr. Aris Thorne"
+                            style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin: 0 auto 1.5rem; border: 4px solid var(--primary);">
+                        <h3>Dr. Aris Thorne</h3>
+                        <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">STEM & Robotics Lead</p>
+                        <p style="opacity: 0.7; font-size: 0.9rem;">Computer science educator specializing in introducing kids to coding, electronics, and game design.</p>
                     </div>
-                    <div class="reveal-right">
-                        <h1 style="color: var(--primary); font-size: 3rem;">Today</h1>
-                        <p style="font-weight: 800; margin-bottom: 1rem;">Excellence</p>
-                        <p style="font-size: 0.9rem; opacity: 0.7;">Serving over 500 households annually with elite
-                            behavioral coaching.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Camp Milestones (Redesigned Modern Card Grid) -->
+        <section style="background: var(--card-bg); padding: 6rem 0;">
+            <div class="container">
+                <div class="reveal-zoom" style="text-align: center; margin-bottom: 4rem;">
+                    <span class="badge-summer float-bob" style="margin-bottom: 1rem; display: inline-flex;">
+                        <i data-lucide="history" style="width: 16px; color: white;"></i> OUR JOURNEY
+                    </span>
+                    <h2 style="margin-top: 0.5rem; color: var(--text);">Our Camp Milestones</h2>
+                    <p style="opacity: 0.85; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Over a decade of inspiring growth, adventure, and summer memories.</p>
+                </div>
+
+                <div class="grid-4 stagger-container">
+                    <div class="reveal-up card" style="padding: 2.5rem 1.75rem; position: relative; border-radius: 24px; border: 1px solid var(--border); transition: all 0.4s ease;">
+                        <div style="background: rgba(233,120,91,0.15); color: var(--coral); padding: 0.4rem 1rem; border-radius: 50px; font-weight: 800; font-size: 0.9rem; width: fit-content; margin-bottom: 1.5rem;">2011</div>
+                        <div style="background: var(--bg); width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: var(--forest-green); margin-bottom: 1.25rem;">
+                            <i data-lucide="rocket" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.75rem; font-size: 1.2rem;">Camp Explorers Founded</h4>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Launched our first summer camp with 50 local youth campers in NY.</p>
+                    </div>
+
+                    <div class="reveal-up card" style="padding: 2.5rem 1.75rem; position: relative; border-radius: 24px; border: 1px solid var(--border); transition: all 0.4s ease;">
+                        <div style="background: rgba(23,63,53,0.12); color: var(--forest-green); padding: 0.4rem 1rem; border-radius: 50px; font-weight: 800; font-size: 0.9rem; width: fit-content; margin-bottom: 1.5rem;">2016</div>
+                        <div style="background: var(--bg); width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: var(--coral); margin-bottom: 1.25rem;">
+                            <i data-lucide="layers" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.75rem; font-size: 1.2rem;">4 Activity Tracks</h4>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Introduced specialized tracks for STEM Coding, Fine Arts, Sports, and Nature Quest.</p>
+                    </div>
+
+                    <div class="reveal-up card" style="padding: 2.5rem 1.75rem; position: relative; border-radius: 24px; border: 1px solid var(--border); transition: all 0.4s ease;">
+                        <div style="background: rgba(233,120,91,0.15); color: var(--coral); padding: 0.4rem 1rem; border-radius: 50px; font-weight: 800; font-size: 0.9rem; width: fit-content; margin-bottom: 1.5rem;">2021</div>
+                        <div style="background: var(--bg); width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: var(--forest-green); margin-bottom: 1.25rem;">
+                            <i data-lucide="layout-dashboard" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.75rem; font-size: 1.2rem;">Parent Portal Launch</h4>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Integrated our parent dashboard for online enrollments, payments, and photos.</p>
+                    </div>
+
+                    <div class="reveal-up card" style="padding: 2.5rem 1.75rem; position: relative; border-radius: 24px; border: 1px solid var(--border); transition: all 0.4s ease;">
+                        <div style="background: rgba(23,63,53,0.12); color: var(--forest-green); padding: 0.4rem 1rem; border-radius: 50px; font-weight: 800; font-size: 0.9rem; width: fit-content; margin-bottom: 1.5rem;">Today</div>
+                        <div style="background: var(--bg); width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: var(--coral); margin-bottom: 1.25rem;">
+                            <i data-lucide="award" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h4 style="margin-bottom: 0.75rem; font-size: 1.2rem;">2,500+ Campers</h4>
+                        <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.6;">Welcoming thousands of kids each summer to our premier camp facility.</p>
                     </div>
                 </div>
             </div>
@@ -221,10 +353,9 @@
             <div class="footer-grid" style="margin-bottom: 5rem;">
                 <div>
                     <a href="index.html" class="footer-logo">
-                        <i data-lucide="dog"></i> Pawsome
+                        <i data-lucide="tent"></i> Camp Explorers
                     </a>
-                    <p style="opacity: 0.7; margin-bottom: 2rem; max-width: 300px;">Setting the elite standard for
-                        in-home canine training through empathy and modern behavioral science.</p>
+                    <p style="opacity: 0.7; margin-bottom: 2rem; max-width: 300px;">Setting the gold standard for kids' summer activity camps through sports, fine arts, coding, and outdoor exploration.</p>
                     <div class="social-links">
                         <a href="#"><i data-lucide="instagram"></i></a>
                         <a href="#"><i data-lucide="facebook"></i></a>
@@ -236,31 +367,31 @@
                     <h4 style="margin-bottom: 1.5rem;">Explore</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
                         <li><a href="index.html#testimonials">Success Stories</a></li>
-                        <li><a href="programs.html">Elite Programs</a></li>
+                        <li><a href="programs.html">Summer Programs</a></li>
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="services.html">Services</a></li>
+                        <li><a href="services.html">Services & Packages</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1.5rem;">Legal</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
-                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="pricing.html">Pricing & Fees</a></li>
                         <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1.5rem;">Contact</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.75rem; opacity: 0.7;">
-                        <li><i data-lucide="map-pin"></i> 123 Dog Lane, NY</li>
-                        <li><i data-lucide="phone"></i> (555) 123-PAWS</li>
-                        <li><i data-lucide="mail"></i> hello@pawsome.com</li>
+                        <li><i data-lucide="map-pin"></i> 123 Camp Adventure Way, NY</li>
+                        <li><i data-lucide="phone"></i> (555) 888-CAMP</li>
+                        <li><i data-lucide="mail"></i> info@campexplorers.com</li>
                     </ul>
                 </div>
             </div>
             <div
                 style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; text-align: center; opacity: 0.5; font-size: 0.9rem;">
-                &copy; 2026 Pawsome Branding. All rights reserved. Professional Dog Training.
+                &copy; 2026 Camp Explorers. All rights reserved. Kids Summer Camp & Activity Program.
             </div>
         </div>
     </footer>
