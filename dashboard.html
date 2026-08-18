@@ -69,8 +69,14 @@
             word-break: break-word;
         }
 
-        .nav-item i {
+        .nav-item i,
+        .nav-item svg,
+        .nav-item .lucide {
+            width: 20px;
+            height: 20px;
             flex-shrink: 0;
+            display: inline-block;
+            vertical-align: middle;
         }
 
         .nav-item span {
@@ -79,8 +85,16 @@
 
         .nav-item:hover,
         .nav-item.active {
-            background: rgba(var(--primary-rgb), 0.1);
-            color: var(--primary);
+            background: rgba(var(--primary-rgb), 0.15);
+            color: var(--primary) !important;
+        }
+
+        .nav-item:hover i,
+        .nav-item:hover svg,
+        .nav-item.active i,
+        .nav-item.active svg {
+            color: var(--primary) !important;
+            stroke: var(--primary) !important;
         }
 
         .nav-item.logout {
@@ -474,23 +488,23 @@
                         data-lucide="x"></i></button>
             </div>
             <div class="nav-items">
-                <div class="nav-item active" data-target="overview"><i data-lucide="layout-dashboard"></i>
+                <div class="nav-item active" data-target="overview"><i data-lucide="layout-dashboard" style="width: 20px; height: 20px;"></i>
                     <span>Parent Overview</span>
                 </div>
-                <div class="nav-item" data-target="book"><i data-lucide="plus-circle"></i> <span>Enroll Child</span>
+                <div class="nav-item" data-target="book"><i data-lucide="plus-circle" style="width: 20px; height: 20px;"></i> <span>Enroll Child</span>
                 </div>
-                <div class="nav-item" data-target="sessions"><i data-lucide="calendar"></i> <span>Camp Schedules</span>
+                <div class="nav-item" data-target="sessions"><i data-lucide="calendar" style="width: 20px; height: 20px;"></i> <span>Camp Schedules</span>
                 </div>
-                <div class="nav-item" data-target="progress"><i data-lucide="award"></i> <span>Child Badges</span></div>
-                <div class="nav-item" data-target="videos"><i data-lucide="video"></i> <span>Photos & Videos</span>
+                <div class="nav-item" data-target="progress"><i data-lucide="award" style="width: 20px; height: 20px;"></i> <span>Child Badges</span></div>
+                <div class="nav-item" data-target="videos"><i data-lucide="video" style="width: 20px; height: 20px;"></i> <span>Photos & Videos</span>
                 </div>
-                <div class="nav-item" data-target="homework"><i data-lucide="clipboard-list"></i> <span>Daily Gear List</span>
+                <div class="nav-item" data-target="homework"><i data-lucide="clipboard-list" style="width: 20px; height: 20px;"></i> <span>Daily Gear List</span>
                 </div>
-                <div class="nav-item" data-target="notes"><i data-lucide="sticky-note"></i> <span>Counselor Notes</span>
+                <div class="nav-item" data-target="notes"><i data-lucide="sticky-note" style="width: 20px; height: 20px;"></i> <span>Counselor Notes</span>
                 </div>
-                <div class="nav-item" data-target="notifications"><i data-lucide="bell"></i> <span>Fee Receipts & Alerts</span>
+                <div class="nav-item" data-target="notifications"><i data-lucide="receipt" style="width: 20px; height: 20px;"></i> <span>Fee Receipts & Alerts</span>
                 </div>
-                <a href="index.html" class="nav-item logout" style="margin-top: 3rem;"><i data-lucide="log-out"></i>
+                <a href="index.html" class="nav-item logout" style="margin-top: 3rem;"><i data-lucide="log-out" style="width: 20px; height: 20px;"></i>
                     <span>Logout</span></a>
             </div>
         </aside>
