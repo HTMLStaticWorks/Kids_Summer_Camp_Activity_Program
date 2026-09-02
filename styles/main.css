@@ -243,6 +243,28 @@
     color: #FFFFFF !important;
 }
 
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23173F35' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.25rem center;
+    background-size: 16px 16px;
+    padding-right: 3rem !important;
+    cursor: pointer;
+}
+
+[data-theme="dark"] select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23F7F3E8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+[dir="rtl"] select {
+    background-position: left 1.25rem center;
+    padding-left: 3rem !important;
+    padding-right: 1.25rem !important;
+}
+
 [data-theme="dark"] input::placeholder,
 [data-theme="dark"] textarea::placeholder {
     color: rgba(247, 243, 232, 0.6) !important;
@@ -1914,6 +1936,89 @@ svg.lucide:hover {
     margin-bottom: 1.25rem;
 }
 
+/* Bento Safety Gold Standard Card Theme Adaptations */
+.bento-safety-card {
+    background: linear-gradient(135deg, #FFF9F2 0%, #F4E8D8 100%);
+    border: 1.5px solid var(--border);
+    color: var(--forest-green);
+}
+
+.bento-safety-card h3 {
+    color: var(--forest-green);
+}
+
+.bento-safety-card p {
+    color: var(--forest-green);
+}
+
+[data-theme="dark"] .bento-safety-card {
+    background: linear-gradient(135deg, #14213D 0%, #0E2922 100%) !important;
+    border-color: #2D6B5B !important;
+    color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .bento-safety-card h3 {
+    color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .bento-safety-card p {
+    color: #F7F3E8 !important;
+}
+
+/* Testimonials Section Theme Adaptations */
+.testimonials-section {
+    background: var(--bg);
+    color: var(--text);
+    padding: 6rem 0;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.testimonials-section h2 {
+    color: var(--text);
+}
+
+.testimonials-section .subtitle {
+    color: var(--text);
+    opacity: 0.8;
+}
+
+.testimonial-card-item {
+    background: var(--card-bg);
+    padding: 3rem;
+    border-radius: 24px;
+    text-align: center;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(23, 63, 53, 0.05);
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.testimonial-card-item p {
+    color: var(--text);
+    opacity: 0.9;
+}
+
+[data-theme="dark"] .testimonials-section {
+    background: #0E2521 !important;
+    color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .testimonials-section h2 {
+    color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .testimonials-section .subtitle {
+    color: rgba(247, 243, 232, 0.85) !important;
+}
+
+[data-theme="dark"] .testimonial-card-item {
+    background: #102B26 !important;
+    border-color: #2D6B5B !important;
+}
+
+[data-theme="dark"] .testimonial-card-item p {
+    color: #F7F3E8 !important;
+}
+
 /* 4. CALENDAR ADVENTURE HERO (Pricing / Schedule) */
 .hero-calendar-grid {
     display: grid;
@@ -2142,10 +2247,20 @@ svg.lucide:hover {
     color: var(--coral);
     padding: 1.5rem 0.5rem;
     border-right: 2px solid rgba(233, 120, 91, 0.3);
+.pricing-hero-img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: top center !important;
 }
 
 /* 📱 RESPONSIVE ADAPTATIONS FOR ALL BREAKPOINTS */
 @media (max-width: 1024px) {
+    .pricing-hero-img {
+        height: 360px !important;
+        object-position: top center !important;
+    }
+
     .ticket-card-grid {
         grid-template-columns: 1fr;
     }
